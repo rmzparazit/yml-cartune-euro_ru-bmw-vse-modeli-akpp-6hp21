@@ -1,0 +1,2160 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<yml_catalog date="2026-05-04 01:01">
+  <shop>
+    <name>cartune-euro.ru</name>
+    <company>cartune-euro.ru</company>
+    <url>https://cartune-euro.ru/</url>
+    <currencies>
+      <currency id="RUB" rate="1"/>
+    </currencies>
+    <categories>
+      <category id="1503223479">АКПП 6HP21 для BMW</category>
+    </categories>
+    <offers>
+      <offer id="220845418948383541571344674807286629544" available="true" type="vendor.model">
+        <name>АКПП 6HP21 BMW 1 2010 E88 N43B20AA 24007630998 c</name>
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0e1415/</url>
+        <price>27999.00</price>
+        <oldprice>30798.90</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>1503223479</categoryId>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/42/0008_42_632.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/42/0008_42_633.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/42/0008_42_634.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/42/0008_42_635.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/42/0008_42_636.jpg</picture>
+        <typePrefix>АКПП</typePrefix>
+        <vendor>BMW</vendor>
+        <model>6HP21 1 2010 E88 N43B20AA 24007630998</model>
+        <description>Контрактная автоматическая коробка передач 6HP21 для BMW 1 серии (E88) 2010 года с двигателем N43B20AA. Пробег 94 264 км. Номер производителя 24007630998. В наличии на складе</description>
+        <sales_notes>Пробег 94 264 км. В наличии в Москве. Гарантия.</sales_notes>
+        <custom_label_0>АКПП 6HP21</custom_label_0>
+        <custom_label_1>BMW</custom_label_1>
+        <custom_label_2>Б/У</custom_label_2>
+        <custom_label_3>Контрактный</custom_label_3>
+        <param name="Кузов">E88</param>
+        <param name="Двигатель">N43B20AA</param>
+        <param name="Год">2010</param>
+        <param name="Номер по производителю">24007630998</param>
+        <param name="Пробег">94 264 км</param>
+      </offer>
+      <offer id="113923495394084075269217529454853913907" available="true" type="vendor.model">
+        <name>АКПП 6HP21 BMW 1 2010 E88 N43B20AA 24007630998</name>
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0e1415/</url>
+        <price>27999.00</price>
+        <oldprice>30798.90</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>1503223479</categoryId>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/42/0008_42_632.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/42/0008_42_633.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/42/0008_42_634.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/42/0008_42_635.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/42/0008_42_636.jpg</picture>
+        <typePrefix>АКПП</typePrefix>
+        <vendor>BMW</vendor>
+        <model>6HP21 1 2010 E88 N43B20AA 24007630998</model>
+        <description>Оригинальная АКПП 6HP21 от BMW, снятая с автомобиля 2010 года. Подходит для моделей 1 серии (E88) с двигателем N43B20AA. Пробег 94 264 км. Гарантия качества.</description>
+        <sales_notes>Пробег 94 264 км. В наличии в Москве. Гарантия.</sales_notes>
+        <custom_label_0>АКПП 6HP21</custom_label_0>
+        <custom_label_1>BMW</custom_label_1>
+        <custom_label_2>Б/У</custom_label_2>
+        <custom_label_3>Контрактный</custom_label_3>
+        <param name="Кузов">E88</param>
+        <param name="Двигатель">N43B20AA</param>
+        <param name="Год">2010</param>
+        <param name="Номер по производителю">24007630998</param>
+        <param name="Пробег">94 264 км</param>
+      </offer>
+      <offer id="196943817713417081757107275357846738454" available="true" type="vendor.model">
+        <name>АКПП 6HP21 BMW 1 2010 E88 N43B20AA 24007630998 заказать</name>
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0e1415/</url>
+        <price>27999.00</price>
+        <oldprice>30798.90</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>1503223479</categoryId>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/42/0008_42_632.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/42/0008_42_633.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/42/0008_42_634.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/42/0008_42_635.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/42/0008_42_636.jpg</picture>
+        <typePrefix>АКПП</typePrefix>
+        <vendor>BMW</vendor>
+        <model>6HP21 1 2010 E88 N43B20AA 24007630998</model>
+        <description>Контрактная АКПП 6HP21 в отличном состоянии. Установлена на BMW 1 (E88) 2010 г.в. двигатель N43B20AA. Пробег 94 264 км. Номер 24007630998. Доставка по Москве.</description>
+        <sales_notes>Пробег 94 264 км. В наличии в Москве. Гарантия.</sales_notes>
+        <custom_label_0>АКПП 6HP21</custom_label_0>
+        <custom_label_1>BMW</custom_label_1>
+        <custom_label_2>Б/У</custom_label_2>
+        <custom_label_3>Контрактный</custom_label_3>
+        <param name="Кузов">E88</param>
+        <param name="Двигатель">N43B20AA</param>
+        <param name="Год">2010</param>
+        <param name="Номер по производителю">24007630998</param>
+        <param name="Пробег">94 264 км</param>
+      </offer>
+      <offer id="270916764125390361442334385735926295527" available="true" type="vendor.model">
+        <name>АКПП 6HP21 BMW 1 2010 E88 N43B20AA 24007630998 купить</name>
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0e1415/</url>
+        <price>27999.00</price>
+        <oldprice>30798.90</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>1503223479</categoryId>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/42/0008_42_632.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/42/0008_42_633.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/42/0008_42_634.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/42/0008_42_635.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/42/0008_42_636.jpg</picture>
+        <typePrefix>АКПП</typePrefix>
+        <vendor>BMW</vendor>
+        <model>6HP21 1 2010 E88 N43B20AA 24007630998</model>
+        <description>Автоматическая коробка передач 6HP21 для BMW 1 серии (E88) 2010 года. Двигатель N43B20AA. Пробег 94 264 км. Оригинальный номер 24007630998. В наличии, возможна отправка.</description>
+        <sales_notes>Пробег 94 264 км. В наличии в Москве. Гарантия.</sales_notes>
+        <custom_label_0>АКПП 6HP21</custom_label_0>
+        <custom_label_1>BMW</custom_label_1>
+        <custom_label_2>Б/У</custom_label_2>
+        <custom_label_3>Контрактный</custom_label_3>
+        <param name="Кузов">E88</param>
+        <param name="Двигатель">N43B20AA</param>
+        <param name="Год">2010</param>
+        <param name="Номер по производителю">24007630998</param>
+        <param name="Пробег">94 264 км</param>
+      </offer>
+      <offer id="279082986279949821566827308976981524115" available="true" type="vendor.model">
+        <name>АКПП 6HP21 BMW 1 2011 E88 N43B20AA 24007630998 c</name>
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0e211c/</url>
+        <price>27999.00</price>
+        <oldprice>30798.90</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>1503223479</categoryId>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/09/0008_09_012.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/09/0008_09_013.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/09/0008_09_014.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/09/0008_09_015.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/09/0008_09_016.jpg</picture>
+        <typePrefix>АКПП</typePrefix>
+        <vendor>BMW</vendor>
+        <model>6HP21 1 2011 E88 N43B20AA 24007630998</model>
+        <description>Контрактная автоматическая коробка передач 6HP21 для BMW 1 серии (E88) 2011 года с двигателем N43B20AA. Пробег 84131 км, оригинальный номер 24007630998. В наличии в Москве</description>
+        <sales_notes>Пробег 84131 км, в наличии в Москве, доставка</sales_notes>
+        <custom_label_0>АКПП 6HP21</custom_label_0>
+        <custom_label_1>BMW</custom_label_1>
+        <custom_label_2>Б/У</custom_label_2>
+        <custom_label_3>Контрактный</custom_label_3>
+        <param name="Кузов">E88</param>
+        <param name="Двигатель">N43B20AA</param>
+        <param name="Год">2011</param>
+        <param name="Номер по производителю">24007630998</param>
+        <param name="Пробег">84131 км</param>
+      </offer>
+      <offer id="296749392326675398931804822977448936897" available="true" type="vendor.model">
+        <name>АКПП 6HP21 BMW 1 2011 E88 N43B20AA 24007630998</name>
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0e211c/</url>
+        <price>27999.00</price>
+        <oldprice>30798.90</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>1503223479</categoryId>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/09/0008_09_012.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/09/0008_09_013.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/09/0008_09_014.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/09/0008_09_015.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/09/0008_09_016.jpg</picture>
+        <typePrefix>АКПП</typePrefix>
+        <vendor>BMW</vendor>
+        <model>6HP21 1 2011 E88 N43B20AA 24007630998</model>
+        <description>Оригинальная контрактная АКПП 6HP21 от BMW 1 (E88) 2011 г.в. Двигатель N43B20AA, артикул 24007630998. Пробег 84131 км. Гарантия качества, быстрая отправка.</description>
+        <sales_notes>Пробег 84131 км, в наличии в Москве, доставка</sales_notes>
+        <custom_label_0>АКПП 6HP21</custom_label_0>
+        <custom_label_1>BMW</custom_label_1>
+        <custom_label_2>Б/У</custom_label_2>
+        <custom_label_3>Контрактный</custom_label_3>
+        <param name="Кузов">E88</param>
+        <param name="Двигатель">N43B20AA</param>
+        <param name="Год">2011</param>
+        <param name="Номер по производителю">24007630998</param>
+        <param name="Пробег">84131 км</param>
+      </offer>
+      <offer id="47319199971270435221176073082898148818" available="true" type="vendor.model">
+        <name>АКПП 6HP21 BMW 1 2011 E88 N43B20AA 24007630998 заказать</name>
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0e211c/</url>
+        <price>27999.00</price>
+        <oldprice>30798.90</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>1503223479</categoryId>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/09/0008_09_012.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/09/0008_09_013.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/09/0008_09_014.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/09/0008_09_015.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/09/0008_09_016.jpg</picture>
+        <typePrefix>АКПП</typePrefix>
+        <vendor>BMW</vendor>
+        <model>6HP21 1 2011 E88 N43B20AA 24007630998</model>
+        <description>Контрактная АКПП 6HP21 для BMW 1 (E88) 2011, двигатель N43B20AA, номер 24007630998. Пробег 84131 км. Состояние отличное, проверена. Доставка по РФ.</description>
+        <sales_notes>Пробег 84131 км, в наличии в Москве, доставка</sales_notes>
+        <custom_label_0>АКПП 6HP21</custom_label_0>
+        <custom_label_1>BMW</custom_label_1>
+        <custom_label_2>Б/У</custom_label_2>
+        <custom_label_3>Контрактный</custom_label_3>
+        <param name="Кузов">E88</param>
+        <param name="Двигатель">N43B20AA</param>
+        <param name="Год">2011</param>
+        <param name="Номер по производителю">24007630998</param>
+        <param name="Пробег">84131 км</param>
+      </offer>
+      <offer id="314757725693458228352504405073329522334" available="true" type="vendor.model">
+        <name>АКПП 6HP21 BMW 1 2011 E88 N43B20AA 24007630998 купить</name>
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0e211c/</url>
+        <price>27999.00</price>
+        <oldprice>30798.90</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>1503223479</categoryId>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/09/0008_09_012.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/09/0008_09_013.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/09/0008_09_014.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/09/0008_09_015.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/09/0008_09_016.jpg</picture>
+        <typePrefix>АКПП</typePrefix>
+        <vendor>BMW</vendor>
+        <model>6HP21 1 2011 E88 N43B20AA 24007630998</model>
+        <description>Автоматическая коробка передач 6HP21 контрактная для BMW 1 (E88) 2011 года. Двигатель N43B20AA, артикул 24007630998. Пробег 84131 км. В наличии на складе в Москве.</description>
+        <sales_notes>Пробег 84131 км, в наличии в Москве, доставка</sales_notes>
+        <custom_label_0>АКПП 6HP21</custom_label_0>
+        <custom_label_1>BMW</custom_label_1>
+        <custom_label_2>Б/У</custom_label_2>
+        <custom_label_3>Контрактный</custom_label_3>
+        <param name="Кузов">E88</param>
+        <param name="Двигатель">N43B20AA</param>
+        <param name="Год">2011</param>
+        <param name="Номер по производителю">24007630998</param>
+        <param name="Пробег">84131 км</param>
+      </offer>
+      <offer id="244656916660339758021996903411549547483" available="true" type="vendor.model">
+        <name>АКПП 6HP21 BMW 3 2010 E90 N43B20AA c доставкой</name>
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0df3b3/</url>
+        <price>31999.00</price>
+        <oldprice>35198.90</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>1503223479</categoryId>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0009/28/0009_28_637.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0009/28/0009_28_638.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0009/28/0009_28_639.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0009/28/0009_28_640.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0009/28/0009_28_641.jpg</picture>
+        <typePrefix>АКПП</typePrefix>
+        <vendor>BMW</vendor>
+        <model>6HP21 3 2010 E90 N43B20AA</model>
+        <description>Контрактная АКПП 6HP21 для BMW 3 (E90) 2010 года с двигателем N43B20AA. Пробег 99 969 км, подтвержденный аукционным листом из Японии. Номер производителя 24007572456</description>
+        <sales_notes>Пробег 99 969 км, аукционный лист, гарантия</sales_notes>
+        <custom_label_0>АКПП 6HP21</custom_label_0>
+        <custom_label_1>BMW</custom_label_1>
+        <custom_label_2>Б/У</custom_label_2>
+        <custom_label_3>Контрактный</custom_label_3>
+        <param name="Кузов">E90</param>
+        <param name="Двигатель">N43B20AA</param>
+        <param name="Год">2010</param>
+        <param name="Номер по производителю">24007572456</param>
+        <param name="Кросс-номера">24007592413, 24007630997</param>
+        <param name="Пробег">99 969 км</param>
+      </offer>
+      <offer id="132670089355671118489933967509392801351" available="true" type="vendor.model">
+        <name>АКПП 6HP21 BMW 3 2010 E90 N43B20AA с гарантией</name>
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0df3b3/</url>
+        <price>31999.00</price>
+        <oldprice>35198.90</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>1503223479</categoryId>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0009/28/0009_28_637.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0009/28/0009_28_638.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0009/28/0009_28_639.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0009/28/0009_28_640.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0009/28/0009_28_641.jpg</picture>
+        <typePrefix>АКПП</typePrefix>
+        <vendor>BMW</vendor>
+        <model>6HP21 3 2010 E90 N43B20AA</model>
+        <description>Оригинальная контрактная АКПП 6HP21 для BMW 3 (E90) 2010. Двигатель N43B20AA. Пробег 99 969 км. Есть аукционный лист. Номер 24007572456. Гарантия. Доставка по РФ.</description>
+        <sales_notes>Пробег 99 969 км, аукционный лист, гарантия</sales_notes>
+        <custom_label_0>АКПП 6HP21</custom_label_0>
+        <custom_label_1>BMW</custom_label_1>
+        <custom_label_2>Б/У</custom_label_2>
+        <custom_label_3>Контрактный</custom_label_3>
+        <param name="Кузов">E90</param>
+        <param name="Двигатель">N43B20AA</param>
+        <param name="Год">2010</param>
+        <param name="Номер по производителю">24007572456</param>
+        <param name="Кросс-номера">24007592413, 24007630997</param>
+        <param name="Пробег">99 969 км</param>
+      </offer>
+      <offer id="280811573177267483510888763992251324282" available="true" type="vendor.model">
+        <name>АКПП 6HP21 BMW 3 2010 E90 N43B20AA заказать</name>
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0df3b3/</url>
+        <price>31999.00</price>
+        <oldprice>35198.90</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>1503223479</categoryId>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0009/28/0009_28_637.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0009/28/0009_28_638.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0009/28/0009_28_639.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0009/28/0009_28_640.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0009/28/0009_28_641.jpg</picture>
+        <typePrefix>АКПП</typePrefix>
+        <vendor>BMW</vendor>
+        <model>6HP21 3 2010 E90 N43B20AA</model>
+        <description>Контрактная АКПП 6HP21 для BMW 3 (E90) 2010, N43B20AA. Пробег 99 969 км. Аукционный лист. Номер 24007572456. Кроссы 24007592413, 24007630997. В наличии Москва.</description>
+        <sales_notes>Пробег 99 969 км, аукционный лист, гарантия</sales_notes>
+        <custom_label_0>АКПП 6HP21</custom_label_0>
+        <custom_label_1>BMW</custom_label_1>
+        <custom_label_2>Б/У</custom_label_2>
+        <custom_label_3>Контрактный</custom_label_3>
+        <param name="Кузов">E90</param>
+        <param name="Двигатель">N43B20AA</param>
+        <param name="Год">2010</param>
+        <param name="Номер по производителю">24007572456</param>
+        <param name="Кросс-номера">24007592413, 24007630997</param>
+        <param name="Пробег">99 969 км</param>
+      </offer>
+      <offer id="186960897790178568712933779339438263437" available="true" type="vendor.model">
+        <name>АКПП 6HP21 BMW 3 2010 E90 N43B20AA купить</name>
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0df3b3/</url>
+        <price>31999.00</price>
+        <oldprice>35198.90</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>1503223479</categoryId>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0009/28/0009_28_637.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0009/28/0009_28_638.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0009/28/0009_28_639.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0009/28/0009_28_640.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0009/28/0009_28_641.jpg</picture>
+        <typePrefix>АКПП</typePrefix>
+        <vendor>BMW</vendor>
+        <model>6HP21 3 2010 E90 N43B20AA</model>
+        <description>АКПП 6HP21 контрактная для BMW 3 (E90) 2010, двигатель N43B20AA. Пробег 99 969 км. Подтверждение пробега аукционным листом. Номер 24007572456. Гарантия.</description>
+        <sales_notes>Пробег 99 969 км, аукционный лист, гарантия</sales_notes>
+        <custom_label_0>АКПП 6HP21</custom_label_0>
+        <custom_label_1>BMW</custom_label_1>
+        <custom_label_2>Б/У</custom_label_2>
+        <custom_label_3>Контрактный</custom_label_3>
+        <param name="Кузов">E90</param>
+        <param name="Двигатель">N43B20AA</param>
+        <param name="Год">2010</param>
+        <param name="Номер по производителю">24007572456</param>
+        <param name="Кросс-номера">24007592413, 24007630997</param>
+        <param name="Пробег">99 969 км</param>
+      </offer>
+      <offer id="332279324419156601059742121810745752998" available="true" type="vendor.model">
+        <name>АКПП 6HP21 BMW 3 2010 E91 N43B20AA c доставкой</name>
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0dc6a0/</url>
+        <price>31999.00</price>
+        <oldprice>35198.90</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>1503223479</categoryId>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/44/0010_44_666.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/44/0010_44_667.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/44/0010_44_668.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/44/0010_44_669.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/44/0010_44_670.jpg</picture>
+        <typePrefix>АКПП</typePrefix>
+        <vendor>BMW</vendor>
+        <model>6HP21 3 2010 E91 N43B20AA</model>
+        <description>Контрактная автоматическая коробка передач 6HP21 для BMW 3 серии E91 2010 года с двигателем N43B20AA. Оригинальный пробег 84 952 км, подтвержденный аукционным листом</description>
+        <sales_notes>Пробег 84952 км, аукционный лист, оригинал</sales_notes>
+        <custom_label_0>АКПП 6HP21</custom_label_0>
+        <custom_label_1>BMW</custom_label_1>
+        <custom_label_2>Б/У</custom_label_2>
+        <custom_label_3>Контрактный</custom_label_3>
+        <param name="Кузов">E91</param>
+        <param name="Двигатель">N43B20AA</param>
+        <param name="Год">2010</param>
+        <param name="Номер по производителю">24007572456</param>
+        <param name="Кросс-номера">24007592413, 24007630997</param>
+        <param name="Пробег">84952 км</param>
+      </offer>
+      <offer id="326626726293176577575784060015709476820" available="true" type="vendor.model">
+        <name>АКПП 6HP21 BMW 3 2010 E91 N43B20AA с гарантией</name>
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0dc6a0/</url>
+        <price>31999.00</price>
+        <oldprice>35198.90</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>1503223479</categoryId>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/44/0010_44_666.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/44/0010_44_667.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/44/0010_44_668.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/44/0010_44_669.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/44/0010_44_670.jpg</picture>
+        <typePrefix>АКПП</typePrefix>
+        <vendor>BMW</vendor>
+        <model>6HP21 3 2010 E91 N43B20AA</model>
+        <description>Оригинальная АКПП 6HP21, снятая с BMW 3 серии E91 2010 года. Двигатель N43B20AA. Пробег 84 952 км. В наличии в Москве. Гарантия качества.</description>
+        <sales_notes>Пробег 84952 км, аукционный лист, оригинал</sales_notes>
+        <custom_label_0>АКПП 6HP21</custom_label_0>
+        <custom_label_1>BMW</custom_label_1>
+        <custom_label_2>Б/У</custom_label_2>
+        <custom_label_3>Контрактный</custom_label_3>
+        <param name="Кузов">E91</param>
+        <param name="Двигатель">N43B20AA</param>
+        <param name="Год">2010</param>
+        <param name="Номер по производителю">24007572456</param>
+        <param name="Кросс-номера">24007592413, 24007630997</param>
+        <param name="Пробег">84952 км</param>
+      </offer>
+      <offer id="162418829621349547858139894408769165705" available="true" type="vendor.model">
+        <name>АКПП 6HP21 BMW 3 2010 E91 N43B20AA заказать</name>
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0dc6a0/</url>
+        <price>31999.00</price>
+        <oldprice>35198.90</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>1503223479</categoryId>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/44/0010_44_666.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/44/0010_44_667.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/44/0010_44_668.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/44/0010_44_669.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/44/0010_44_670.jpg</picture>
+        <typePrefix>АКПП</typePrefix>
+        <vendor>BMW</vendor>
+        <model>6HP21 3 2010 E91 N43B20AA</model>
+        <description>Контрактная коробка передач 6HP21 для BMW 3 серии E91 2010. Двигатель N43B20AA. Пробег 84 952 км. Есть аукционный лист. Номер 24007572456.</description>
+        <sales_notes>Пробег 84952 км, аукционный лист, оригинал</sales_notes>
+        <custom_label_0>АКПП 6HP21</custom_label_0>
+        <custom_label_1>BMW</custom_label_1>
+        <custom_label_2>Б/У</custom_label_2>
+        <custom_label_3>Контрактный</custom_label_3>
+        <param name="Кузов">E91</param>
+        <param name="Двигатель">N43B20AA</param>
+        <param name="Год">2010</param>
+        <param name="Номер по производителю">24007572456</param>
+        <param name="Кросс-номера">24007592413, 24007630997</param>
+        <param name="Пробег">84952 км</param>
+      </offer>
+      <offer id="280944656384851126695733846213713274726" available="true" type="vendor.model">
+        <name>АКПП 6HP21 BMW 3 2010 E91 N43B20AA купить</name>
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0dc6a0/</url>
+        <price>31999.00</price>
+        <oldprice>35198.90</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>1503223479</categoryId>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/44/0010_44_666.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/44/0010_44_667.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/44/0010_44_668.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/44/0010_44_669.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/44/0010_44_670.jpg</picture>
+        <typePrefix>АКПП</typePrefix>
+        <vendor>BMW</vendor>
+        <model>6HP21 3 2010 E91 N43B20AA</model>
+        <description>Автоматическая коробка передач 6HP21 от BMW 3 серии E91 2010 года. Двигатель N43B20AA. Пробег 84 952 км. Оригинал. Доставка по РФ.</description>
+        <sales_notes>Пробег 84952 км, аукционный лист, оригинал</sales_notes>
+        <custom_label_0>АКПП 6HP21</custom_label_0>
+        <custom_label_1>BMW</custom_label_1>
+        <custom_label_2>Б/У</custom_label_2>
+        <custom_label_3>Контрактный</custom_label_3>
+        <param name="Кузов">E91</param>
+        <param name="Двигатель">N43B20AA</param>
+        <param name="Год">2010</param>
+        <param name="Номер по производителю">24007572456</param>
+        <param name="Кросс-номера">24007592413, 24007630997</param>
+        <param name="Пробег">84952 км</param>
+      </offer>
+      <offer id="22824452039613029760323871922185836856" available="true" type="vendor.model">
+        <name>АКПП 6HP21 BMW 1 2010 E82 N43B20AA c доставкой</name>
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0ec436/</url>
+        <price>34999.00</price>
+        <oldprice>38498.90</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>1503223479</categoryId>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0003/98/0003_98_460.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0003/98/0003_98_461.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0003/98/0003_98_462.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0003/98/0003_98_463.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0003/98/0003_98_464.jpg</picture>
+        <typePrefix>АКПП</typePrefix>
+        <vendor>BMW</vendor>
+        <model>6HP21 1 2010 E82 N43B20AA</model>
+        <description>Контрактная АКПП 6HP21 для BMW 1 (E82) 2010 года с двигателем N43B20AA. Оригинальный пробег 70389 км, подтвержденный аукционным листом из Японии. Номер производителя</description>
+        <sales_notes>Оригинальный пробег 70389 км, аукционный лист</sales_notes>
+        <custom_label_0>АКПП 6HP21</custom_label_0>
+        <custom_label_1>BMW</custom_label_1>
+        <custom_label_2>Б/У</custom_label_2>
+        <custom_label_3>Контрактный</custom_label_3>
+        <param name="Кузов">E82</param>
+        <param name="Двигатель">N43B20AA</param>
+        <param name="Год">2010</param>
+        <param name="Номер по производителю">643ZP2019910</param>
+      </offer>
+      <offer id="241369606130533224195923197888382463342" available="true" type="vendor.model">
+        <name>АКПП 6HP21 BMW 1 2010 E82 N43B20AA с гарантией</name>
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0ec436/</url>
+        <price>34999.00</price>
+        <oldprice>38498.90</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>1503223479</categoryId>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0003/98/0003_98_460.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0003/98/0003_98_461.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0003/98/0003_98_462.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0003/98/0003_98_463.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0003/98/0003_98_464.jpg</picture>
+        <typePrefix>АКПП</typePrefix>
+        <vendor>BMW</vendor>
+        <model>6HP21 1 2010 E82 N43B20AA</model>
+        <description>Оригинальная контрактная АКПП 6HP21 от BMW 1 (E82) 2010 года. Пробег 70389 км, аукционный лист прилагается. Двигатель N43B20AA. Номер 643ZP2019910. Доставка по Москве и РФ.</description>
+        <sales_notes>Оригинальный пробег 70389 км, аукционный лист</sales_notes>
+        <custom_label_0>АКПП 6HP21</custom_label_0>
+        <custom_label_1>BMW</custom_label_1>
+        <custom_label_2>Б/У</custom_label_2>
+        <custom_label_3>Контрактный</custom_label_3>
+        <param name="Кузов">E82</param>
+        <param name="Двигатель">N43B20AA</param>
+        <param name="Год">2010</param>
+        <param name="Номер по производителю">643ZP2019910</param>
+      </offer>
+      <offer id="277294336016855679163390010736604606754" available="true" type="vendor.model">
+        <name>АКПП 6HP21 BMW 1 2010 E82 N43B20AA заказать</name>
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0ec436/</url>
+        <price>34999.00</price>
+        <oldprice>38498.90</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>1503223479</categoryId>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0003/98/0003_98_460.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0003/98/0003_98_461.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0003/98/0003_98_462.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0003/98/0003_98_463.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0003/98/0003_98_464.jpg</picture>
+        <typePrefix>АКПП</typePrefix>
+        <vendor>BMW</vendor>
+        <model>6HP21 1 2010 E82 N43B20AA</model>
+        <description>Контрактная АКПП 6HP21 для BMW 1 (E82) 2010 года. Пробег 70389 км, аукционный лист из Японии. Двигатель N43B20AA, номер 643ZP2019910. Гарантия качества. Самовывоз из Видного.</description>
+        <sales_notes>Оригинальный пробег 70389 км, аукционный лист</sales_notes>
+        <custom_label_0>АКПП 6HP21</custom_label_0>
+        <custom_label_1>BMW</custom_label_1>
+        <custom_label_2>Б/У</custom_label_2>
+        <custom_label_3>Контрактный</custom_label_3>
+        <param name="Кузов">E82</param>
+        <param name="Двигатель">N43B20AA</param>
+        <param name="Год">2010</param>
+        <param name="Номер по производителю">643ZP2019910</param>
+      </offer>
+      <offer id="133334336542106198750298160465049841399" available="true" type="vendor.model">
+        <name>АКПП 6HP21 BMW 1 2010 E82 N43B20AA купить</name>
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0ec436/</url>
+        <price>34999.00</price>
+        <oldprice>38498.90</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>1503223479</categoryId>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0003/98/0003_98_460.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0003/98/0003_98_461.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0003/98/0003_98_462.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0003/98/0003_98_463.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0003/98/0003_98_464.jpg</picture>
+        <typePrefix>АКПП</typePrefix>
+        <vendor>BMW</vendor>
+        <model>6HP21 1 2010 E82 N43B20AA</model>
+        <description>АКПП 6HP21 контрактная для BMW 1 (E82) 2010 года. Оригинальный пробег 70389 км, подтвержден аукционным листом. Двигатель N43B20AA, номер 643ZP2019910. В наличии в Москве.</description>
+        <sales_notes>Оригинальный пробег 70389 км, аукционный лист</sales_notes>
+        <custom_label_0>АКПП 6HP21</custom_label_0>
+        <custom_label_1>BMW</custom_label_1>
+        <custom_label_2>Б/У</custom_label_2>
+        <custom_label_3>Контрактный</custom_label_3>
+        <param name="Кузов">E82</param>
+        <param name="Двигатель">N43B20AA</param>
+        <param name="Год">2010</param>
+        <param name="Номер по производителю">643ZP2019910</param>
+      </offer>
+      <offer id="340146042722436019846997158598579923064" available="true" type="vendor.model">
+        <name>АКПП 6HP21 BMW 3 2007 E91 N54B30A 24007572071 c</name>
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0e2109/</url>
+        <price>37999.00</price>
+        <oldprice>41798.90</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>1503223479</categoryId>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/08/0008_08_824.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/08/0008_08_825.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/08/0008_08_826.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/08/0008_08_827.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/08/0008_08_828.jpg</picture>
+        <typePrefix>АКПП</typePrefix>
+        <vendor>BMW</vendor>
+        <model>6HP21 3 2007 E91 N54B30A 24007572071</model>
+        <description>Контрактная автоматическая коробка передач 6HP21 для BMW 3 серии E91 2007 года с двигателем N54B30A. Оригинальный пробег 132711 км, аукционный лист из Японии. Номер</description>
+        <sales_notes>Оригинал, пробег 132711 км, аукционный лист</sales_notes>
+        <custom_label_0>АКПП 6HP21</custom_label_0>
+        <custom_label_1>BMW</custom_label_1>
+        <custom_label_2>Б/У</custom_label_2>
+        <custom_label_3>Контрактный</custom_label_3>
+        <param name="Кузов">E91</param>
+        <param name="Двигатель">N54B30A</param>
+        <param name="Год">2007</param>
+        <param name="Номер по производителю">24007572071</param>
+        <param name="Пробег">132711 км</param>
+      </offer>
+      <offer id="212812033474994232929730293446838538402" available="true" type="vendor.model">
+        <name>АКПП 6HP21 BMW 3 2007 E91 N54B30A 24007572071</name>
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0e2109/</url>
+        <price>37999.00</price>
+        <oldprice>41798.90</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>1503223479</categoryId>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/08/0008_08_824.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/08/0008_08_825.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/08/0008_08_826.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/08/0008_08_827.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/08/0008_08_828.jpg</picture>
+        <typePrefix>АКПП</typePrefix>
+        <vendor>BMW</vendor>
+        <model>6HP21 3 2007 E91 N54B30A 24007572071</model>
+        <description>Оригинальная контрактная АКПП 6HP21 от BMW 3 E91. Пробег 132711 км, подтвержденный аукционным листом. Идеально подходит для замены.</description>
+        <sales_notes>Оригинал, пробег 132711 км, аукционный лист</sales_notes>
+        <custom_label_0>АКПП 6HP21</custom_label_0>
+        <custom_label_1>BMW</custom_label_1>
+        <custom_label_2>Б/У</custom_label_2>
+        <custom_label_3>Контрактный</custom_label_3>
+        <param name="Кузов">E91</param>
+        <param name="Двигатель">N54B30A</param>
+        <param name="Год">2007</param>
+        <param name="Номер по производителю">24007572071</param>
+        <param name="Пробег">132711 км</param>
+      </offer>
+      <offer id="65554180223281804023653084691842701356" available="true" type="vendor.model">
+        <name>АКПП 6HP21 BMW 3 2007 E91 N54B30A 24007572071 заказать</name>
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0e2109/</url>
+        <price>37999.00</price>
+        <oldprice>41798.90</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>1503223479</categoryId>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/08/0008_08_824.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/08/0008_08_825.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/08/0008_08_826.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/08/0008_08_827.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/08/0008_08_828.jpg</picture>
+        <typePrefix>АКПП</typePrefix>
+        <vendor>BMW</vendor>
+        <model>6HP21 3 2007 E91 N54B30A 24007572071</model>
+        <description>Контрактная коробка передач 6HP21 для BMW 3 E91 2007 года. Двигатель N54B30A. Пробег 132711 км. В наличии на складе в Москве.</description>
+        <sales_notes>Оригинал, пробег 132711 км, аукционный лист</sales_notes>
+        <custom_label_0>АКПП 6HP21</custom_label_0>
+        <custom_label_1>BMW</custom_label_1>
+        <custom_label_2>Б/У</custom_label_2>
+        <custom_label_3>Контрактный</custom_label_3>
+        <param name="Кузов">E91</param>
+        <param name="Двигатель">N54B30A</param>
+        <param name="Год">2007</param>
+        <param name="Номер по производителю">24007572071</param>
+        <param name="Пробег">132711 км</param>
+      </offer>
+      <offer id="28682275834318376083683235724996185608" available="true" type="vendor.model">
+        <name>АКПП 6HP21 BMW 3 2007 E91 N54B30A 24007572071 купить</name>
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0e2109/</url>
+        <price>37999.00</price>
+        <oldprice>41798.90</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>1503223479</categoryId>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/08/0008_08_824.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/08/0008_08_825.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/08/0008_08_826.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/08/0008_08_827.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/08/0008_08_828.jpg</picture>
+        <typePrefix>АКПП</typePrefix>
+        <vendor>BMW</vendor>
+        <model>6HP21 3 2007 E91 N54B30A 24007572071</model>
+        <description>Автоматическая коробка передач 6HP21, снятая с BMW 3 E91 2007 года. Оригинальный пробег 132711 км. Есть аукционный лист. Номер 24007572071.</description>
+        <sales_notes>Оригинал, пробег 132711 км, аукционный лист</sales_notes>
+        <custom_label_0>АКПП 6HP21</custom_label_0>
+        <custom_label_1>BMW</custom_label_1>
+        <custom_label_2>Б/У</custom_label_2>
+        <custom_label_3>Контрактный</custom_label_3>
+        <param name="Кузов">E91</param>
+        <param name="Двигатель">N54B30A</param>
+        <param name="Год">2007</param>
+        <param name="Номер по производителю">24007572071</param>
+        <param name="Пробег">132711 км</param>
+      </offer>
+      <offer id="237045480835405724942879324405959341827" available="true" type="vendor.model">
+        <name>АКПП 6HP21 BMW 1 2008 E82 N54B30A c доставкой</name>
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0df351/</url>
+        <price>37999.00</price>
+        <oldprice>41798.90</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>1503223479</categoryId>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0009/27/0009_27_577.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0009/27/0009_27_578.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0009/27/0009_27_579.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0009/27/0009_27_580.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0009/27/0009_27_581.jpg</picture>
+        <typePrefix>АКПП</typePrefix>
+        <vendor>BMW</vendor>
+        <model>6HP21 1 2008 E82 N54B30A 24007572071</model>
+        <description>Контрактная АКПП 6HP21 для BMW 1 (E82) 2008 года с двигателем N54B30A. Оригинальный пробег 124858 км, подтвержденный аукционным листом из Японии. Номер производителя</description>
+        <sales_notes>Оригинальный пробег 124858 км, аукционный лист</sales_notes>
+        <custom_label_0>АКПП 6HP21</custom_label_0>
+        <custom_label_1>BMW</custom_label_1>
+        <custom_label_2>Б/У</custom_label_2>
+        <custom_label_3>Контрактный</custom_label_3>
+        <param name="Кузов">E82</param>
+        <param name="Двигатель">N54B30A</param>
+        <param name="Год">2008</param>
+        <param name="Номер по производителю">24007572071</param>
+        <param name="Кросс-номера">24007592493</param>
+        <param name="Пробег">124858 км</param>
+      </offer>
+      <offer id="333069343990134359239896670456057643405" available="true" type="vendor.model">
+        <name>АКПП 6HP21 BMW 1 2008 E82 N54B30A с гарантией</name>
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0df351/</url>
+        <price>37999.00</price>
+        <oldprice>41798.90</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>1503223479</categoryId>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0009/27/0009_27_577.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0009/27/0009_27_578.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0009/27/0009_27_579.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0009/27/0009_27_580.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0009/27/0009_27_581.jpg</picture>
+        <typePrefix>АКПП</typePrefix>
+        <vendor>BMW</vendor>
+        <model>6HP21 1 2008 E82 N54B30A 24007572071</model>
+        <description>Оригинальная контрактная АКПП 6HP21 для BMW 1 (E82) 2008. Пробег 124858 км, аукционный лист. Номер 24007572071. Гарантия, доставка по РФ.</description>
+        <sales_notes>Оригинальный пробег 124858 км, аукционный лист</sales_notes>
+        <custom_label_0>АКПП 6HP21</custom_label_0>
+        <custom_label_1>BMW</custom_label_1>
+        <custom_label_2>Б/У</custom_label_2>
+        <custom_label_3>Контрактный</custom_label_3>
+        <param name="Кузов">E82</param>
+        <param name="Двигатель">N54B30A</param>
+        <param name="Год">2008</param>
+        <param name="Номер по производителю">24007572071</param>
+        <param name="Кросс-номера">24007592493</param>
+        <param name="Пробег">124858 км</param>
+      </offer>
+      <offer id="134889792796226987665508958442966555736" available="true" type="vendor.model">
+        <name>АКПП 6HP21 BMW 1 2008 E82 N54B30A заказать</name>
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0df351/</url>
+        <price>37999.00</price>
+        <oldprice>41798.90</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>1503223479</categoryId>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0009/27/0009_27_577.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0009/27/0009_27_578.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0009/27/0009_27_579.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0009/27/0009_27_580.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0009/27/0009_27_581.jpg</picture>
+        <typePrefix>АКПП</typePrefix>
+        <vendor>BMW</vendor>
+        <model>6HP21 1 2008 E82 N54B30A 24007572071</model>
+        <description>Контрактная АКПП 6HP21 для BMW 1 (E82) 2008, двигатель N54B30A. Пробег 124858 км, аукционный лист. Номер 24007572071. В наличии, возможна отправка.</description>
+        <sales_notes>Оригинальный пробег 124858 км, аукционный лист</sales_notes>
+        <custom_label_0>АКПП 6HP21</custom_label_0>
+        <custom_label_1>BMW</custom_label_1>
+        <custom_label_2>Б/У</custom_label_2>
+        <custom_label_3>Контрактный</custom_label_3>
+        <param name="Кузов">E82</param>
+        <param name="Двигатель">N54B30A</param>
+        <param name="Год">2008</param>
+        <param name="Номер по производителю">24007572071</param>
+        <param name="Кросс-номера">24007592493</param>
+        <param name="Пробег">124858 км</param>
+      </offer>
+      <offer id="11856254620926637258289163871175718244" available="true" type="vendor.model">
+        <name>АКПП 6HP21 BMW 1 2008 E82 N54B30A купить</name>
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0df351/</url>
+        <price>37999.00</price>
+        <oldprice>41798.90</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>1503223479</categoryId>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0009/27/0009_27_577.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0009/27/0009_27_578.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0009/27/0009_27_579.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0009/27/0009_27_580.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0009/27/0009_27_581.jpg</picture>
+        <typePrefix>АКПП</typePrefix>
+        <vendor>BMW</vendor>
+        <model>6HP21 1 2008 E82 N54B30A 24007572071</model>
+        <description>АКПП 6HP21 контрактная для BMW 1 (E82) 2008. Оригинальный пробег 124858 км, аукционный лист. Номер 24007572071. Гарантия, самовывоз и доставка.</description>
+        <sales_notes>Оригинальный пробег 124858 км, аукционный лист</sales_notes>
+        <custom_label_0>АКПП 6HP21</custom_label_0>
+        <custom_label_1>BMW</custom_label_1>
+        <custom_label_2>Б/У</custom_label_2>
+        <custom_label_3>Контрактный</custom_label_3>
+        <param name="Кузов">E82</param>
+        <param name="Двигатель">N54B30A</param>
+        <param name="Год">2008</param>
+        <param name="Номер по производителю">24007572071</param>
+        <param name="Кросс-номера">24007592493</param>
+        <param name="Пробег">124858 км</param>
+      </offer>
+      <offer id="48490482490602942945297753014810818684" available="true" type="vendor.model">
+        <name>АКПП 6HP21 BMW 1 2008 E82 N54B30A 24007572071 c</name>
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0e21ee/</url>
+        <price>37999.00</price>
+        <oldprice>41798.90</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>1503223479</categoryId>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/10/0008_10_932.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/10/0008_10_933.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/10/0008_10_934.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/10/0008_10_935.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/10/0008_10_936.jpg</picture>
+        <typePrefix>АКПП</typePrefix>
+        <vendor>BMW</vendor>
+        <model>6HP21 1 2008 E82 N54B30A 24007572071</model>
+        <description>Контрактная АКПП 6HP21 для BMW 1 (E82) 2008, двигатель N54B30A, арт. 24007572071. Пробег 158941 км, аукционный лист, оригинал из Японии. Гарантия, доставка по РФ.</description>
+        <sales_notes>Пробег 158941 км, аукционный лист, оригинал</sales_notes>
+        <custom_label_0>АКПП 6HP21</custom_label_0>
+        <custom_label_1>BMW</custom_label_1>
+        <custom_label_2>Б/У</custom_label_2>
+        <custom_label_3>Контрактный</custom_label_3>
+        <param name="Кузов">E82</param>
+        <param name="Двигатель">N54B30A</param>
+        <param name="Год">2008</param>
+        <param name="Номер по производителю">24007572071</param>
+        <param name="Кросс-номера">24007592493</param>
+        <param name="Пробег">158941 км</param>
+      </offer>
+      <offer id="63831409236323587220056455318125039339" available="true" type="vendor.model">
+        <name>АКПП 6HP21 BMW 1 2008 E82 N54B30A 24007572071</name>
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0e21ee/</url>
+        <price>37999.00</price>
+        <oldprice>41798.90</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>1503223479</categoryId>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/10/0008_10_932.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/10/0008_10_933.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/10/0008_10_934.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/10/0008_10_935.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/10/0008_10_936.jpg</picture>
+        <typePrefix>АКПП</typePrefix>
+        <vendor>BMW</vendor>
+        <model>6HP21 1 2008 E82 N54B30A 24007572071</model>
+        <description>Оригинальная АКПП 6HP21 с пробегом 158941 км для BMW 1 (E82) 2008. Номер 24007572071. В наличии в Москве. Подходит на N54B30A.</description>
+        <sales_notes>Пробег 158941 км, аукционный лист, оригинал</sales_notes>
+        <custom_label_0>АКПП 6HP21</custom_label_0>
+        <custom_label_1>BMW</custom_label_1>
+        <custom_label_2>Б/У</custom_label_2>
+        <custom_label_3>Контрактный</custom_label_3>
+        <param name="Кузов">E82</param>
+        <param name="Двигатель">N54B30A</param>
+        <param name="Год">2008</param>
+        <param name="Номер по производителю">24007572071</param>
+        <param name="Кросс-номера">24007592493</param>
+        <param name="Пробег">158941 км</param>
+      </offer>
+      <offer id="136231920270888948586136749195202414467" available="true" type="vendor.model">
+        <name>АКПП 6HP21 BMW 1 2008 E82 N54B30A 24007572071 заказать</name>
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0e21ee/</url>
+        <price>37999.00</price>
+        <oldprice>41798.90</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>1503223479</categoryId>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/10/0008_10_932.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/10/0008_10_933.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/10/0008_10_934.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/10/0008_10_935.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/10/0008_10_936.jpg</picture>
+        <typePrefix>АКПП</typePrefix>
+        <vendor>BMW</vendor>
+        <model>6HP21 1 2008 E82 N54B30A 24007572071</model>
+        <description>Контрактная АКПП 6HP21 для BMW 1 (E82) 2008, двигатель N54B30A. Артикул 24007572071. Пробег 158941 км, аукционный лист. Доставка по РФ.</description>
+        <sales_notes>Пробег 158941 км, аукционный лист, оригинал</sales_notes>
+        <custom_label_0>АКПП 6HP21</custom_label_0>
+        <custom_label_1>BMW</custom_label_1>
+        <custom_label_2>Б/У</custom_label_2>
+        <custom_label_3>Контрактный</custom_label_3>
+        <param name="Кузов">E82</param>
+        <param name="Двигатель">N54B30A</param>
+        <param name="Год">2008</param>
+        <param name="Номер по производителю">24007572071</param>
+        <param name="Кросс-номера">24007592493</param>
+        <param name="Пробег">158941 км</param>
+      </offer>
+      <offer id="237619094227639860858990638733211712264" available="true" type="vendor.model">
+        <name>АКПП 6HP21 BMW 1 2008 E82 N54B30A 24007572071 купить</name>
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0e21ee/</url>
+        <price>37999.00</price>
+        <oldprice>41798.90</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>1503223479</categoryId>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/10/0008_10_932.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/10/0008_10_933.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/10/0008_10_934.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/10/0008_10_935.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/10/0008_10_936.jpg</picture>
+        <typePrefix>АКПП</typePrefix>
+        <vendor>BMW</vendor>
+        <model>6HP21 1 2008 E82 N54B30A 24007572071</model>
+        <description>АКПП 6HP21 для BMW 1 (E82) 2008, N54B30A, арт. 24007572071. Контрактная, пробег 158941 км. В наличии в Москве. Гарантия.</description>
+        <sales_notes>Пробег 158941 км, аукционный лист, оригинал</sales_notes>
+        <custom_label_0>АКПП 6HP21</custom_label_0>
+        <custom_label_1>BMW</custom_label_1>
+        <custom_label_2>Б/У</custom_label_2>
+        <custom_label_3>Контрактный</custom_label_3>
+        <param name="Кузов">E82</param>
+        <param name="Двигатель">N54B30A</param>
+        <param name="Год">2008</param>
+        <param name="Номер по производителю">24007572071</param>
+        <param name="Кросс-номера">24007592493</param>
+        <param name="Пробег">158941 км</param>
+      </offer>
+      <offer id="75446773534864447077692783909946658424" available="true" type="vendor.model">
+        <name>АКПП 6HP21 BMW 3 2008 E93 N54B30A c доставкой</name>
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0e35f8/</url>
+        <price>37999.00</price>
+        <oldprice>41798.90</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>1503223479</categoryId>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0007/60/0007_60_499.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0007/60/0007_60_500.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0007/60/0007_60_501.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0007/60/0007_60_502.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0007/60/0007_60_503.jpg</picture>
+        <typePrefix>АКПП</typePrefix>
+        <vendor>BMW</vendor>
+        <model>6HP21 3 2008 E93 N54B30A 24007572071</model>
+        <description>Контрактная автоматическая коробка передач 6HP21 для BMW 3 серии E93 2008 года с двигателем N54B30A. Оригинальный пробег 148070 км, аукционный лист из Японии. Номер</description>
+        <sales_notes>Оригинальный пробег 148070 км, аукционный лист</sales_notes>
+        <custom_label_0>АКПП 6HP21</custom_label_0>
+        <custom_label_1>BMW</custom_label_1>
+        <custom_label_2>Б/У</custom_label_2>
+        <custom_label_3>Контрактный</custom_label_3>
+        <param name="Кузов">E93</param>
+        <param name="Двигатель">N54B30A</param>
+        <param name="Год">2008</param>
+        <param name="Номер по производителю">24007572071</param>
+        <param name="Пробег">148070 км</param>
+      </offer>
+      <offer id="23038795822400505951981463213026744960" available="true" type="vendor.model">
+        <name>АКПП 6HP21 BMW 3 2008 E93 N54B30A с гарантией</name>
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0e35f8/</url>
+        <price>37999.00</price>
+        <oldprice>41798.90</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>1503223479</categoryId>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0007/60/0007_60_499.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0007/60/0007_60_500.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0007/60/0007_60_501.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0007/60/0007_60_502.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0007/60/0007_60_503.jpg</picture>
+        <typePrefix>АКПП</typePrefix>
+        <vendor>BMW</vendor>
+        <model>6HP21 3 2008 E93 N54B30A 24007572071</model>
+        <description>Б/у АКПП 6HP21 от BMW 3 серии E93 2008, двигатель N54B30A. Пробег 148070 км, подтвержденный аукционным листом. Идеально подходит для замены.</description>
+        <sales_notes>Оригинальный пробег 148070 км, аукционный лист</sales_notes>
+        <custom_label_0>АКПП 6HP21</custom_label_0>
+        <custom_label_1>BMW</custom_label_1>
+        <custom_label_2>Б/У</custom_label_2>
+        <custom_label_3>Контрактный</custom_label_3>
+        <param name="Кузов">E93</param>
+        <param name="Двигатель">N54B30A</param>
+        <param name="Год">2008</param>
+        <param name="Номер по производителю">24007572071</param>
+        <param name="Пробег">148070 км</param>
+      </offer>
+      <offer id="255547708370864303605406818520347602778" available="true" type="vendor.model">
+        <name>АКПП 6HP21 BMW 3 2008 E93 N54B30A заказать</name>
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0e35f8/</url>
+        <price>37999.00</price>
+        <oldprice>41798.90</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>1503223479</categoryId>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0007/60/0007_60_499.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0007/60/0007_60_500.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0007/60/0007_60_501.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0007/60/0007_60_502.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0007/60/0007_60_503.jpg</picture>
+        <typePrefix>АКПП</typePrefix>
+        <vendor>BMW</vendor>
+        <model>6HP21 3 2008 E93 N54B30A 24007572071</model>
+        <description>Контрактная коробка передач 6HP21 для BMW 3 (E93) 2008, N54B30A. С пробегом 148070 км, с аукционным листом. Номер детали 24007572071.</description>
+        <sales_notes>Оригинальный пробег 148070 км, аукционный лист</sales_notes>
+        <custom_label_0>АКПП 6HP21</custom_label_0>
+        <custom_label_1>BMW</custom_label_1>
+        <custom_label_2>Б/У</custom_label_2>
+        <custom_label_3>Контрактный</custom_label_3>
+        <param name="Кузов">E93</param>
+        <param name="Двигатель">N54B30A</param>
+        <param name="Год">2008</param>
+        <param name="Номер по производителю">24007572071</param>
+        <param name="Пробег">148070 км</param>
+      </offer>
+      <offer id="253890973566705639010786949713950568235" available="true" type="vendor.model">
+        <name>АКПП 6HP21 BMW 3 2008 E93 N54B30A купить</name>
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0e35f8/</url>
+        <price>37999.00</price>
+        <oldprice>41798.90</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>1503223479</categoryId>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0007/60/0007_60_499.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0007/60/0007_60_500.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0007/60/0007_60_501.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0007/60/0007_60_502.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0007/60/0007_60_503.jpg</picture>
+        <typePrefix>АКПП</typePrefix>
+        <vendor>BMW</vendor>
+        <model>6HP21 3 2008 E93 N54B30A 24007572071</model>
+        <description>Автоматическая трансмиссия 6HP21 для BMW 3 серии E93 2008 года, двигатель N54B30A. Оригинальный пробег 148070 км, аукционный лист прилагается.</description>
+        <sales_notes>Оригинальный пробег 148070 км, аукционный лист</sales_notes>
+        <custom_label_0>АКПП 6HP21</custom_label_0>
+        <custom_label_1>BMW</custom_label_1>
+        <custom_label_2>Б/У</custom_label_2>
+        <custom_label_3>Контрактный</custom_label_3>
+        <param name="Кузов">E93</param>
+        <param name="Двигатель">N54B30A</param>
+        <param name="Год">2008</param>
+        <param name="Номер по производителю">24007572071</param>
+        <param name="Пробег">148070 км</param>
+      </offer>
+      <offer id="145847811668371429716366008611930098113" available="true" type="vendor.model">
+        <name>АКПП 6HP21 BMW Z4 2009 E89 N52B25AF 24007630973 c</name>
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0df383/</url>
+        <price>37999.00</price>
+        <oldprice>41798.90</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>1503223479</categoryId>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0009/28/0009_28_063.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0009/28/0009_28_064.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0009/28/0009_28_065.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0009/28/0009_28_066.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0009/28/0009_28_067.jpg</picture>
+        <typePrefix>АКПП</typePrefix>
+        <vendor>BMW</vendor>
+        <model>6HP21 Z4 2009 E89 N52B25AF 24007630973</model>
+        <description>Контрактная АКПП 6HP21 для BMW Z4 E89 2009. Оригинальный пробег 106895 км. Есть аукционный лист. Номер 24007630973.</description>
+        <sales_notes>Оригинальный пробег 106895 км. Есть аукционный</sales_notes>
+        <custom_label_0>АКПП 6HP21</custom_label_0>
+        <custom_label_1>BMW</custom_label_1>
+        <custom_label_2>Б/У</custom_label_2>
+        <custom_label_3>Контрактный</custom_label_3>
+        <param name="Кузов">E89</param>
+        <param name="Двигатель">N52B25AF</param>
+        <param name="Год">2009</param>
+        <param name="Номер по производителю">24007630973</param>
+        <param name="Кросс-номера">24007630974</param>
+        <param name="Пробег">106895 км</param>
+      </offer>
+      <offer id="133323753730661354393010335467785495697" available="true" type="vendor.model">
+        <name>АКПП 6HP21 BMW Z4 2009 E89 N52B25AF 24007630973</name>
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0df383/</url>
+        <price>37999.00</price>
+        <oldprice>41798.90</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>1503223479</categoryId>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0009/28/0009_28_063.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0009/28/0009_28_064.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0009/28/0009_28_065.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0009/28/0009_28_066.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0009/28/0009_28_067.jpg</picture>
+        <typePrefix>АКПП</typePrefix>
+        <vendor>BMW</vendor>
+        <model>6HP21 Z4 2009 E89 N52B25AF 24007630973</model>
+        <description>АКПП 6HP21 с пробегом 106895 км. Подходит на BMW Z4 E89 2009. В наличии в Москве.</description>
+        <sales_notes>Оригинальный пробег 106895 км. Есть аукционный</sales_notes>
+        <custom_label_0>АКПП 6HP21</custom_label_0>
+        <custom_label_1>BMW</custom_label_1>
+        <custom_label_2>Б/У</custom_label_2>
+        <custom_label_3>Контрактный</custom_label_3>
+        <param name="Кузов">E89</param>
+        <param name="Двигатель">N52B25AF</param>
+        <param name="Год">2009</param>
+        <param name="Номер по производителю">24007630973</param>
+        <param name="Кросс-номера">24007630974</param>
+        <param name="Пробег">106895 км</param>
+      </offer>
+      <offer id="325550267420638720448645910368305317841" available="true" type="vendor.model">
+        <name>АКПП 6HP21 BMW Z4 2009 E89 N52B25AF 24007630973 заказать</name>
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0df383/</url>
+        <price>37999.00</price>
+        <oldprice>41798.90</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>1503223479</categoryId>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0009/28/0009_28_063.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0009/28/0009_28_064.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0009/28/0009_28_065.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0009/28/0009_28_066.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0009/28/0009_28_067.jpg</picture>
+        <typePrefix>АКПП</typePrefix>
+        <vendor>BMW</vendor>
+        <model>6HP21 Z4 2009 E89 N52B25AF 24007630973</model>
+        <description>Контрактная коробка передач 6HP21 для BMW Z4. Оригинальный номер 24007630973. Доставка по РФ.</description>
+        <sales_notes>Оригинальный пробег 106895 км. Есть аукционный</sales_notes>
+        <custom_label_0>АКПП 6HP21</custom_label_0>
+        <custom_label_1>BMW</custom_label_1>
+        <custom_label_2>Б/У</custom_label_2>
+        <custom_label_3>Контрактный</custom_label_3>
+        <param name="Кузов">E89</param>
+        <param name="Двигатель">N52B25AF</param>
+        <param name="Год">2009</param>
+        <param name="Номер по производителю">24007630973</param>
+        <param name="Кросс-номера">24007630974</param>
+        <param name="Пробег">106895 км</param>
+      </offer>
+      <offer id="303283599567852792139066603281167534616" available="true" type="vendor.model">
+        <name>АКПП 6HP21 BMW Z4 2009 E89 N52B25AF 24007630973 купить</name>
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0df383/</url>
+        <price>37999.00</price>
+        <oldprice>41798.90</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>1503223479</categoryId>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0009/28/0009_28_063.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0009/28/0009_28_064.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0009/28/0009_28_065.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0009/28/0009_28_066.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0009/28/0009_28_067.jpg</picture>
+        <typePrefix>АКПП</typePrefix>
+        <vendor>BMW</vendor>
+        <model>6HP21 Z4 2009 E89 N52B25AF 24007630973</model>
+        <description>АКПП 6HP21 от BMW Z4 2009. Пробег 106895 км. Гарантия качества. Звоните!</description>
+        <sales_notes>Оригинальный пробег 106895 км. Есть аукционный</sales_notes>
+        <custom_label_0>АКПП 6HP21</custom_label_0>
+        <custom_label_1>BMW</custom_label_1>
+        <custom_label_2>Б/У</custom_label_2>
+        <custom_label_3>Контрактный</custom_label_3>
+        <param name="Кузов">E89</param>
+        <param name="Двигатель">N52B25AF</param>
+        <param name="Год">2009</param>
+        <param name="Номер по производителю">24007630973</param>
+        <param name="Кросс-номера">24007630974</param>
+        <param name="Пробег">106895 км</param>
+      </offer>
+      <offer id="10799009263081070565777333616225461651" available="true" type="vendor.model">
+        <name>АКПП 6HP21 BMW 3 2008 E93 N54B30A c доставкой</name>
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0e1404/</url>
+        <price>37999.00</price>
+        <oldprice>41798.90</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>1503223479</categoryId>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/42/0008_42_450.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/42/0008_42_451.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/42/0008_42_452.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/42/0008_42_453.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/42/0008_42_454.jpg</picture>
+        <typePrefix>АКПП</typePrefix>
+        <vendor>BMW</vendor>
+        <model>6HP21 3 2008 E93 N54B30A 24007572071</model>
+        <description>Контрактная АКПП 6HP21 для BMW 3 серии E93 2008 года с двигателем N54B30A. Оригинальный пробег 120 077 км, аукционный лист из Японии. Гарантия.</description>
+        <sales_notes>Пробег 120077 км, аукционный лист, гарантия</sales_notes>
+        <custom_label_0>АКПП 6HP21</custom_label_0>
+        <custom_label_1>BMW</custom_label_1>
+        <custom_label_2>Б/У</custom_label_2>
+        <custom_label_3>Контрактный</custom_label_3>
+        <param name="Кузов">E93</param>
+        <param name="Двигатель">N54B30A</param>
+        <param name="Год">2008</param>
+        <param name="Номер по производителю">24007572071</param>
+        <param name="Пробег">120077 км</param>
+      </offer>
+      <offer id="288877866747209793655088565932443297815" available="true" type="vendor.model">
+        <name>АКПП 6HP21 BMW 3 E93 N54B30A с гарантией</name>
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0e1404/</url>
+        <price>37999.00</price>
+        <oldprice>41798.90</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>1503223479</categoryId>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/42/0008_42_450.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/42/0008_42_451.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/42/0008_42_452.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/42/0008_42_453.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/42/0008_42_454.jpg</picture>
+        <typePrefix>АКПП</typePrefix>
+        <vendor>BMW</vendor>
+        <model>6HP21 3 2008 E93 N54B30A 24007572071</model>
+        <description>Б/у АКПП 6HP21 от BMW 3 E93 с мотором N54B30A. Пробег 120 077 км, подтверждён аукционным листом. В наличии в Москве.</description>
+        <sales_notes>Пробег 120077 км, аукционный лист, гарантия</sales_notes>
+        <custom_label_0>АКПП 6HP21</custom_label_0>
+        <custom_label_1>BMW</custom_label_1>
+        <custom_label_2>Б/У</custom_label_2>
+        <custom_label_3>Контрактный</custom_label_3>
+        <param name="Кузов">E93</param>
+        <param name="Двигатель">N54B30A</param>
+        <param name="Год">2008</param>
+        <param name="Номер по производителю">24007572071</param>
+        <param name="Пробег">120077 км</param>
+      </offer>
+      <offer id="180570021131175732986231114448692187393" available="true" type="vendor.model">
+        <name>АКПП 6HP21 24007572071 BMW 3 заказать</name>
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0e1404/</url>
+        <price>37999.00</price>
+        <oldprice>41798.90</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>1503223479</categoryId>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/42/0008_42_450.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/42/0008_42_451.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/42/0008_42_452.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/42/0008_42_453.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/42/0008_42_454.jpg</picture>
+        <typePrefix>АКПП</typePrefix>
+        <vendor>BMW</vendor>
+        <model>6HP21 3 2008 E93 N54B30A 24007572071</model>
+        <description>Оригинальная АКПП 6HP21 с номером 24007572071 для BMW 3 серии E93. Снята с авто 2008 года, пробег 120 077 км. Есть аукционный лист.</description>
+        <sales_notes>Пробег 120077 км, аукционный лист, гарантия</sales_notes>
+        <custom_label_0>АКПП 6HP21</custom_label_0>
+        <custom_label_1>BMW</custom_label_1>
+        <custom_label_2>Б/У</custom_label_2>
+        <custom_label_3>Контрактный</custom_label_3>
+        <param name="Кузов">E93</param>
+        <param name="Двигатель">N54B30A</param>
+        <param name="Год">2008</param>
+        <param name="Номер по производителю">24007572071</param>
+        <param name="Пробег">120077 км</param>
+      </offer>
+      <offer id="198082699118123597414401905697766621908" available="true" type="vendor.model">
+        <name>АКПП 6HP21 контрактная BMW 3 купить</name>
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0e1404/</url>
+        <price>37999.00</price>
+        <oldprice>41798.90</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>1503223479</categoryId>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/42/0008_42_450.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/42/0008_42_451.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/42/0008_42_452.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/42/0008_42_453.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/42/0008_42_454.jpg</picture>
+        <typePrefix>АКПП</typePrefix>
+        <vendor>BMW</vendor>
+        <model>6HP21 3 2008 E93 N54B30A 24007572071</model>
+        <description>Контрактная АКПП 6HP21 для BMW 3 (E93) 2008 г.в. Двигатель N54B30A. Пробег 120 077 км, аукционный лист. Доставка по РФ.</description>
+        <sales_notes>Пробег 120077 км, аукционный лист, гарантия</sales_notes>
+        <custom_label_0>АКПП 6HP21</custom_label_0>
+        <custom_label_1>BMW</custom_label_1>
+        <custom_label_2>Б/У</custom_label_2>
+        <custom_label_3>Контрактный</custom_label_3>
+        <param name="Кузов">E93</param>
+        <param name="Двигатель">N54B30A</param>
+        <param name="Год">2008</param>
+        <param name="Номер по производителю">24007572071</param>
+        <param name="Пробег">120077 км</param>
+      </offer>
+      <offer id="308690763164365249956370753978435210009" available="true" type="vendor.model">
+        <name>АКПП 6HP21 BMW 3 2007 E92 N54B30A 24007572071 c</name>
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0e642b/</url>
+        <price>37999.00</price>
+        <oldprice>41798.90</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>1503223479</categoryId>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0006/34/0006_34_419.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0006/34/0006_34_420.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0006/34/0006_34_421.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0006/34/0006_34_422.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0006/34/0006_34_423.jpg</picture>
+        <typePrefix>АКПП</typePrefix>
+        <vendor>BMW</vendor>
+        <model>6HP21 3 2007 E92 N54B30A 24007572071</model>
+        <description>Контрактная автоматическая коробка передач 6HP21 для BMW 3 серии E92 2007 года с двигателем N54B30A. Оригинальный пробег 122400 км, подтвержденный аукционным листом. Номер</description>
+        <sales_notes>Оригинальный пробег 122400 км, аукционный лист</sales_notes>
+        <custom_label_0>АКПП 6HP21</custom_label_0>
+        <custom_label_1>BMW</custom_label_1>
+        <custom_label_2>Б/У</custom_label_2>
+        <custom_label_3>Контрактный</custom_label_3>
+        <param name="Кузов">E92</param>
+        <param name="Двигатель">N54B30A</param>
+        <param name="Год">2007</param>
+        <param name="Номер по производителю">24007572071</param>
+        <param name="Кросс-номера">24007592493</param>
+        <param name="Пробег">122400 км</param>
+      </offer>
+      <offer id="37574485128614915238851948926818605274" available="true" type="vendor.model">
+        <name>АКПП 6HP21 BMW 3 2007 E92 N54B30A 24007572071</name>
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0e642b/</url>
+        <price>37999.00</price>
+        <oldprice>41798.90</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>1503223479</categoryId>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0006/34/0006_34_419.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0006/34/0006_34_420.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0006/34/0006_34_421.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0006/34/0006_34_422.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0006/34/0006_34_423.jpg</picture>
+        <typePrefix>АКПП</typePrefix>
+        <vendor>BMW</vendor>
+        <model>6HP21 3 2007 E92 N54B30A 24007572071</model>
+        <description>Оригинальная контрактная АКПП 6HP21 от BMW 3 E92 2007. Двигатель N54B30A, пробег 122400 км. В комплекте аукционный лист. Номер 24007572071. Гарантия качества, доставка по РФ.</description>
+        <sales_notes>Оригинальный пробег 122400 км, аукционный лист</sales_notes>
+        <custom_label_0>АКПП 6HP21</custom_label_0>
+        <custom_label_1>BMW</custom_label_1>
+        <custom_label_2>Б/У</custom_label_2>
+        <custom_label_3>Контрактный</custom_label_3>
+        <param name="Кузов">E92</param>
+        <param name="Двигатель">N54B30A</param>
+        <param name="Год">2007</param>
+        <param name="Номер по производителю">24007572071</param>
+        <param name="Кросс-номера">24007592493</param>
+        <param name="Пробег">122400 км</param>
+      </offer>
+      <offer id="215495337483888219475077218322265405884" available="true" type="vendor.model">
+        <name>АКПП 6HP21 BMW 3 2007 E92 N54B30A 24007572071 заказать</name>
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0e642b/</url>
+        <price>37999.00</price>
+        <oldprice>41798.90</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>1503223479</categoryId>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0006/34/0006_34_419.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0006/34/0006_34_420.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0006/34/0006_34_421.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0006/34/0006_34_422.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0006/34/0006_34_423.jpg</picture>
+        <typePrefix>АКПП</typePrefix>
+        <vendor>BMW</vendor>
+        <model>6HP21 3 2007 E92 N54B30A 24007572071</model>
+        <description>Контрактная АКПП 6HP21 для BMW 3 серии E92 2007. Оригинальный пробег 122400 км, аукционный лист. Номер 24007572071, кросс 24007592493. В наличии в Москве, возможна отправка</description>
+        <sales_notes>Оригинальный пробег 122400 км, аукционный лист</sales_notes>
+        <custom_label_0>АКПП 6HP21</custom_label_0>
+        <custom_label_1>BMW</custom_label_1>
+        <custom_label_2>Б/У</custom_label_2>
+        <custom_label_3>Контрактный</custom_label_3>
+        <param name="Кузов">E92</param>
+        <param name="Двигатель">N54B30A</param>
+        <param name="Год">2007</param>
+        <param name="Номер по производителю">24007572071</param>
+        <param name="Кросс-номера">24007592493</param>
+        <param name="Пробег">122400 км</param>
+      </offer>
+      <offer id="268942771269980122363702298177237115196" available="true" type="vendor.model">
+        <name>АКПП 6HP21 BMW 3 2007 E92 N54B30A 24007572071 купить</name>
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0e642b/</url>
+        <price>37999.00</price>
+        <oldprice>41798.90</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>1503223479</categoryId>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0006/34/0006_34_419.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0006/34/0006_34_420.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0006/34/0006_34_421.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0006/34/0006_34_422.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0006/34/0006_34_423.jpg</picture>
+        <typePrefix>АКПП</typePrefix>
+        <vendor>BMW</vendor>
+        <model>6HP21 3 2007 E92 N54B30A 24007572071</model>
+        <description>Автоматическая коробка передач 6HP21 контрактная для BMW 3 E92 2007. Пробег 122400 км, аукционный лист. Номер 24007572071. Подходит на двигатель N54B30A. Доставка по России.</description>
+        <sales_notes>Оригинальный пробег 122400 км, аукционный лист</sales_notes>
+        <custom_label_0>АКПП 6HP21</custom_label_0>
+        <custom_label_1>BMW</custom_label_1>
+        <custom_label_2>Б/У</custom_label_2>
+        <custom_label_3>Контрактный</custom_label_3>
+        <param name="Кузов">E92</param>
+        <param name="Двигатель">N54B30A</param>
+        <param name="Год">2007</param>
+        <param name="Номер по производителю">24007572071</param>
+        <param name="Кросс-номера">24007592493</param>
+        <param name="Пробег">122400 км</param>
+      </offer>
+      <offer id="284708719900324091330958327704960011180" available="true" type="vendor.model">
+        <name>АКПП 6HP21 BMW 3 2012 E92 N53B30A c доставкой</name>
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0da4a8/</url>
+        <price>37999.00</price>
+        <oldprice>41798.90</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>1503223479</categoryId>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0011/34/0011_34_348.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0011/34/0011_34_349.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0011/34/0011_34_350.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0011/34/0011_34_351.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0011/34/0011_34_352.jpg</picture>
+        <typePrefix>АКПП</typePrefix>
+        <vendor>BMW</vendor>
+        <model>6HP21 3 2012 E92 N53B30A 24007630974</model>
+        <description>Контрактная автоматическая коробка передач 6HP21 для BMW 3 серии E92 2012 года с двигателем N53B30A. Оригинальный пробег 131775 км, подтвержденный аукционным листом</description>
+        <sales_notes>Пробег 131775 км, аукционный лист, оригинал</sales_notes>
+        <custom_label_0>АКПП 6HP21</custom_label_0>
+        <custom_label_1>BMW</custom_label_1>
+        <custom_label_2>Б/У</custom_label_2>
+        <custom_label_3>Контрактный</custom_label_3>
+        <param name="Кузов">E92</param>
+        <param name="Двигатель">N53B30A</param>
+        <param name="Год">2012</param>
+        <param name="Номер по производителю">24007630974</param>
+        <param name="Кросс-номера">24007630973</param>
+        <param name="Пробег">131775 км</param>
+      </offer>
+      <offer id="225623147704462246646404237303840861723" available="true" type="vendor.model">
+        <name>АКПП 6HP21 BMW 3 E92 N53B30A 24007630974 с гарантией</name>
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0da4a8/</url>
+        <price>37999.00</price>
+        <oldprice>41798.90</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>1503223479</categoryId>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0011/34/0011_34_348.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0011/34/0011_34_349.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0011/34/0011_34_350.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0011/34/0011_34_351.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0011/34/0011_34_352.jpg</picture>
+        <typePrefix>АКПП</typePrefix>
+        <vendor>BMW</vendor>
+        <model>6HP21 3 2012 E92 N53B30A 24007630974</model>
+        <description>Оригинальная контрактная АКПП 6HP21 для BMW 3 E92 2012. Двигатель N53B30A. Пробег 131775 км. Есть аукционный лист. Номер 24007630974. Гарантия качества. Доставка по РФ.</description>
+        <sales_notes>Пробег 131775 км, аукционный лист, оригинал</sales_notes>
+        <custom_label_0>АКПП 6HP21</custom_label_0>
+        <custom_label_1>BMW</custom_label_1>
+        <custom_label_2>Б/У</custom_label_2>
+        <custom_label_3>Контрактный</custom_label_3>
+        <param name="Кузов">E92</param>
+        <param name="Двигатель">N53B30A</param>
+        <param name="Год">2012</param>
+        <param name="Номер по производителю">24007630974</param>
+        <param name="Кросс-номера">24007630973</param>
+        <param name="Пробег">131775 км</param>
+      </offer>
+      <offer id="220359731792319161823856418509081737145" available="true" type="vendor.model">
+        <name>АКПП 6HP21 BMW 3 2012 E92 24007630974 заказать</name>
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0da4a8/</url>
+        <price>37999.00</price>
+        <oldprice>41798.90</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>1503223479</categoryId>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0011/34/0011_34_348.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0011/34/0011_34_349.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0011/34/0011_34_350.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0011/34/0011_34_351.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0011/34/0011_34_352.jpg</picture>
+        <typePrefix>АКПП</typePrefix>
+        <vendor>BMW</vendor>
+        <model>6HP21 3 2012 E92 N53B30A 24007630974</model>
+        <description>Контрактная АКПП 6HP21 от BMW 3 2012 E92 N53B30A. Пробег 131775 км. Аукционный лист прилагается. Номер 24007630974. Кросс 24007630973. В наличии в Москве.</description>
+        <sales_notes>Пробег 131775 км, аукционный лист, оригинал</sales_notes>
+        <custom_label_0>АКПП 6HP21</custom_label_0>
+        <custom_label_1>BMW</custom_label_1>
+        <custom_label_2>Б/У</custom_label_2>
+        <custom_label_3>Контрактный</custom_label_3>
+        <param name="Кузов">E92</param>
+        <param name="Двигатель">N53B30A</param>
+        <param name="Год">2012</param>
+        <param name="Номер по производителю">24007630974</param>
+        <param name="Кросс-номера">24007630973</param>
+        <param name="Пробег">131775 км</param>
+      </offer>
+      <offer id="303608585816038897563712023097118416456" available="true" type="vendor.model">
+        <name>АКПП 6HP21 BMW 3 E92 2012 N53B30A купить</name>
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0da4a8/</url>
+        <price>37999.00</price>
+        <oldprice>41798.90</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>1503223479</categoryId>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0011/34/0011_34_348.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0011/34/0011_34_349.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0011/34/0011_34_350.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0011/34/0011_34_351.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0011/34/0011_34_352.jpg</picture>
+        <typePrefix>АКПП</typePrefix>
+        <vendor>BMW</vendor>
+        <model>6HP21 3 2012 E92 N53B30A 24007630974</model>
+        <description>Автоматическая коробка передач 6HP21 контрактная для BMW 3 E92 2012 года. Двигатель N53B30A. Пробег 131775 км. Оригинальный номер 24007630974. Подтверждение пробега</description>
+        <sales_notes>Пробег 131775 км, аукционный лист, оригинал</sales_notes>
+        <custom_label_0>АКПП 6HP21</custom_label_0>
+        <custom_label_1>BMW</custom_label_1>
+        <custom_label_2>Б/У</custom_label_2>
+        <custom_label_3>Контрактный</custom_label_3>
+        <param name="Кузов">E92</param>
+        <param name="Двигатель">N53B30A</param>
+        <param name="Год">2012</param>
+        <param name="Номер по производителю">24007630974</param>
+        <param name="Кросс-номера">24007630973</param>
+        <param name="Пробег">131775 км</param>
+      </offer>
+      <offer id="69756586153586557633838494665076645868" available="true" type="vendor.model">
+        <name>АКПП 6HP21 BMW 3 2012 E92 N53B30A c доставкой</name>
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0e22a9/</url>
+        <price>41999.00</price>
+        <oldprice>46198.90</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>1503223479</categoryId>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/07/0008_07_855.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/07/0008_07_856.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/07/0008_07_857.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/07/0008_07_858.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/07/0008_07_859.jpg</picture>
+        <typePrefix>АКПП</typePrefix>
+        <vendor>BMW</vendor>
+        <model>6HP21 3 2012 E92 N53B30A 24007630973</model>
+        <description>Контрактная автоматическая коробка передач 6HP21 для BMW 3 серии E92 2012 года с двигателем N53B30A. Оригинальный пробег 83 213 км, подтвержденный аукционным листом</description>
+        <sales_notes>Оригинальный пробег 83 213 км, аукционный лист</sales_notes>
+        <custom_label_0>АКПП 6HP21</custom_label_0>
+        <custom_label_1>BMW</custom_label_1>
+        <custom_label_2>Б/У</custom_label_2>
+        <custom_label_3>Контрактный</custom_label_3>
+        <param name="Кузов">E92</param>
+        <param name="Двигатель">N53B30A</param>
+        <param name="Год">2012</param>
+        <param name="Номер по производителю">24007630973</param>
+        <param name="Пробег">83 213 км</param>
+      </offer>
+      <offer id="64989974754180328711223882570371242257" available="true" type="vendor.model">
+        <name>АКПП 6HP21 BMW 3 2012 E92 N53B30A с гарантией</name>
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0e22a9/</url>
+        <price>41999.00</price>
+        <oldprice>46198.90</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>1503223479</categoryId>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/07/0008_07_855.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/07/0008_07_856.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/07/0008_07_857.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/07/0008_07_858.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/07/0008_07_859.jpg</picture>
+        <typePrefix>АКПП</typePrefix>
+        <vendor>BMW</vendor>
+        <model>6HP21 3 2012 E92 N53B30A 24007630973</model>
+        <description>Оригинальная контрактная АКПП 6HP21 от BMW 3 (E92) 2012 г.в. Двигатель N53B30A. Пробег 83 213 км. В комплекте аукционный лист. Номер 24007630973. Гарантия качества.</description>
+        <sales_notes>Оригинальный пробег 83 213 км, аукционный лист</sales_notes>
+        <custom_label_0>АКПП 6HP21</custom_label_0>
+        <custom_label_1>BMW</custom_label_1>
+        <custom_label_2>Б/У</custom_label_2>
+        <custom_label_3>Контрактный</custom_label_3>
+        <param name="Кузов">E92</param>
+        <param name="Двигатель">N53B30A</param>
+        <param name="Год">2012</param>
+        <param name="Номер по производителю">24007630973</param>
+        <param name="Пробег">83 213 км</param>
+      </offer>
+      <offer id="169529452650137469802322705295587920979" available="true" type="vendor.model">
+        <name>АКПП 6HP21 BMW 3 2012 E92 N53B30A заказать</name>
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0e22a9/</url>
+        <price>41999.00</price>
+        <oldprice>46198.90</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>1503223479</categoryId>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/07/0008_07_855.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/07/0008_07_856.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/07/0008_07_857.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/07/0008_07_858.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/07/0008_07_859.jpg</picture>
+        <typePrefix>АКПП</typePrefix>
+        <vendor>BMW</vendor>
+        <model>6HP21 3 2012 E92 N53B30A 24007630973</model>
+        <description>Контрактная АКПП 6HP21 для BMW 3 E92 2012. Двигатель N53B30A. Пробег 83 213 км. Аукционный лист в наличии. Номер 24007630973. Подходит для замены.</description>
+        <sales_notes>Оригинальный пробег 83 213 км, аукционный лист</sales_notes>
+        <custom_label_0>АКПП 6HP21</custom_label_0>
+        <custom_label_1>BMW</custom_label_1>
+        <custom_label_2>Б/У</custom_label_2>
+        <custom_label_3>Контрактный</custom_label_3>
+        <param name="Кузов">E92</param>
+        <param name="Двигатель">N53B30A</param>
+        <param name="Год">2012</param>
+        <param name="Номер по производителю">24007630973</param>
+        <param name="Пробег">83 213 км</param>
+      </offer>
+      <offer id="6279663074882733678103367370023832797" available="true" type="vendor.model">
+        <name>АКПП 6HP21 BMW 3 2012 E92 N53B30A купить</name>
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0e22a9/</url>
+        <price>41999.00</price>
+        <oldprice>46198.90</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>1503223479</categoryId>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/07/0008_07_855.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/07/0008_07_856.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/07/0008_07_857.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/07/0008_07_858.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/07/0008_07_859.jpg</picture>
+        <typePrefix>АКПП</typePrefix>
+        <vendor>BMW</vendor>
+        <model>6HP21 3 2012 E92 N53B30A 24007630973</model>
+        <description>Б/у АКПП 6HP21 от BMW 3 (E92) 2012 года. Двигатель N53B30A. Пробег 83 213 км. Есть аукционный лист. Номер 24007630973. Проверена, готова к установке.</description>
+        <sales_notes>Оригинальный пробег 83 213 км, аукционный лист</sales_notes>
+        <custom_label_0>АКПП 6HP21</custom_label_0>
+        <custom_label_1>BMW</custom_label_1>
+        <custom_label_2>Б/У</custom_label_2>
+        <custom_label_3>Контрактный</custom_label_3>
+        <param name="Кузов">E92</param>
+        <param name="Двигатель">N53B30A</param>
+        <param name="Год">2012</param>
+        <param name="Номер по производителю">24007630973</param>
+        <param name="Пробег">83 213 км</param>
+      </offer>
+      <offer id="69697444219321020542524023305349229519" available="true" type="vendor.model">
+        <name>АКПП 6HP21 BMW 6 2008 E63 N52B30AF c доставкой</name>
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0e20d2/</url>
+        <price>41999.00</price>
+        <oldprice>46198.90</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>1503223479</categoryId>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/13/0008_13_596.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/13/0008_13_597.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/13/0008_13_598.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/13/0008_13_599.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/13/0008_13_600.jpg</picture>
+        <typePrefix>АКПП</typePrefix>
+        <vendor>BMW</vendor>
+        <model>6HP21 6 2008 E63 N52B30AF 24007592501</model>
+        <description>Контрактная автоматическая коробка передач 6HP21 для BMW 6 серии (E63) 2008 года с двигателем N52B30AF. Пробег 95740 км, подтвержденный аукционным листом из Японии.</description>
+        <sales_notes>Пробег 95740 км, аукционный лист, доставка по РФ</sales_notes>
+        <custom_label_0>АКПП 6HP21</custom_label_0>
+        <custom_label_1>BMW</custom_label_1>
+        <custom_label_2>Б/У</custom_label_2>
+        <custom_label_3>Контрактный</custom_label_3>
+        <param name="Кузов">E63</param>
+        <param name="Двигатель">N52B30AF</param>
+        <param name="Год">2008</param>
+        <param name="Номер по производителю">24007592501</param>
+        <param name="Пробег">95740 км</param>
+      </offer>
+      <offer id="18082946474368955590492871103978567916" available="true" type="vendor.model">
+        <name>АКПП 6HP21 BMW 6 2008 E63 N52B30AF с гарантией</name>
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0e20d2/</url>
+        <price>41999.00</price>
+        <oldprice>46198.90</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>1503223479</categoryId>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/13/0008_13_596.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/13/0008_13_597.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/13/0008_13_598.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/13/0008_13_599.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/13/0008_13_600.jpg</picture>
+        <typePrefix>АКПП</typePrefix>
+        <vendor>BMW</vendor>
+        <model>6HP21 6 2008 E63 N52B30AF 24007592501</model>
+        <description>Оригинальная контрактная АКПП 6HP21 от BMW 6 (E63) 2008. Двигатель N52B30AF, пробег 95740 км. В наличии на складе в Москве. Гарантия качества.</description>
+        <sales_notes>Пробег 95740 км, аукционный лист, доставка по РФ</sales_notes>
+        <custom_label_0>АКПП 6HP21</custom_label_0>
+        <custom_label_1>BMW</custom_label_1>
+        <custom_label_2>Б/У</custom_label_2>
+        <custom_label_3>Контрактный</custom_label_3>
+        <param name="Кузов">E63</param>
+        <param name="Двигатель">N52B30AF</param>
+        <param name="Год">2008</param>
+        <param name="Номер по производителю">24007592501</param>
+        <param name="Пробег">95740 км</param>
+      </offer>
+      <offer id="54232717007057589411688143061451026720" available="true" type="vendor.model">
+        <name>АКПП 6HP21 BMW 6 2008 E63 N52B30AF заказать</name>
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0e20d2/</url>
+        <price>41999.00</price>
+        <oldprice>46198.90</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>1503223479</categoryId>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/13/0008_13_596.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/13/0008_13_597.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/13/0008_13_598.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/13/0008_13_599.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/13/0008_13_600.jpg</picture>
+        <typePrefix>АКПП</typePrefix>
+        <vendor>BMW</vendor>
+        <model>6HP21 6 2008 E63 N52B30AF 24007592501</model>
+        <description>Автоматическая коробка передач 6HP21 для BMW 6 (E63) 2008 года. Контрактная, с пробегом 95740 км. Номер 24007592501. Подходит для двигателя N52B30AF.</description>
+        <sales_notes>Пробег 95740 км, аукционный лист, доставка по РФ</sales_notes>
+        <custom_label_0>АКПП 6HP21</custom_label_0>
+        <custom_label_1>BMW</custom_label_1>
+        <custom_label_2>Б/У</custom_label_2>
+        <custom_label_3>Контрактный</custom_label_3>
+        <param name="Кузов">E63</param>
+        <param name="Двигатель">N52B30AF</param>
+        <param name="Год">2008</param>
+        <param name="Номер по производителю">24007592501</param>
+        <param name="Пробег">95740 км</param>
+      </offer>
+      <offer id="14743584873351410041275835987812107443" available="true" type="vendor.model">
+        <name>АКПП 6HP21 BMW 6 2008 E63 N52B30AF купить</name>
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0e20d2/</url>
+        <price>41999.00</price>
+        <oldprice>46198.90</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>1503223479</categoryId>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/13/0008_13_596.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/13/0008_13_597.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/13/0008_13_598.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/13/0008_13_599.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/13/0008_13_600.jpg</picture>
+        <typePrefix>АКПП</typePrefix>
+        <vendor>BMW</vendor>
+        <model>6HP21 6 2008 E63 N52B30AF 24007592501</model>
+        <description>Контрактная АКПП 6HP21 для BMW 6 серии (E63) 2008. Двигатель N52B30AF, пробег 95740 км. Есть аукционный лист. Доставка по РФ.</description>
+        <sales_notes>Пробег 95740 км, аукционный лист, доставка по РФ</sales_notes>
+        <custom_label_0>АКПП 6HP21</custom_label_0>
+        <custom_label_1>BMW</custom_label_1>
+        <custom_label_2>Б/У</custom_label_2>
+        <custom_label_3>Контрактный</custom_label_3>
+        <param name="Кузов">E63</param>
+        <param name="Двигатель">N52B30AF</param>
+        <param name="Год">2008</param>
+        <param name="Номер по производителю">24007592501</param>
+        <param name="Пробег">95740 км</param>
+      </offer>
+      <offer id="79697638317944679528283480445476097928" available="true" type="vendor.model">
+        <name>АКПП 6HP21 BMW 5 2008 E60 N52B25AF c доставкой</name>
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0e3266/</url>
+        <price>42999.00</price>
+        <oldprice>47298.90</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>1503223479</categoryId>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0007/66/0007_66_052.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0007/66/0007_66_053.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0007/66/0007_66_054.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0007/66/0007_66_055.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0007/66/0007_66_056.jpg</picture>
+        <typePrefix>АКПП</typePrefix>
+        <vendor>BMW</vendor>
+        <model>6HP21 5 2008 E60 N52B25AF 24007565595</model>
+        <description>Контрактная АКПП 6HP21 для BMW 5 серии E60 2008 года с двигателем N52B25AF. Оригинальный пробег 104983 км, подтвержденный аукционным листом из Японии. Номер производителя</description>
+        <sales_notes>Оригинальный пробег 104983 км, аукционный лист</sales_notes>
+        <custom_label_0>АКПП 6HP21</custom_label_0>
+        <custom_label_1>BMW</custom_label_1>
+        <custom_label_2>Б/У</custom_label_2>
+        <custom_label_3>Контрактный</custom_label_3>
+        <param name="Кузов">E60</param>
+        <param name="Двигатель">N52B25AF</param>
+        <param name="Год">2008</param>
+        <param name="Номер по производителю">24007565595</param>
+        <param name="Пробег">104983 км</param>
+      </offer>
+      <offer id="167087819616427360506853826901698167995" available="true" type="vendor.model">
+        <name>АКПП 6HP21 BMW 5 2008 E60 N52B25AF с гарантией</name>
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0e3266/</url>
+        <price>42999.00</price>
+        <oldprice>47298.90</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>1503223479</categoryId>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0007/66/0007_66_052.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0007/66/0007_66_053.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0007/66/0007_66_054.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0007/66/0007_66_055.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0007/66/0007_66_056.jpg</picture>
+        <typePrefix>АКПП</typePrefix>
+        <vendor>BMW</vendor>
+        <model>6HP21 5 2008 E60 N52B25AF 24007565595</model>
+        <description>Оригинальная контрактная АКПП 6HP21 от BMW 5 серии E60 2008 года. Двигатель N52B25AF, пробег 104983 км. В комплекте аукционный лист. Гарантия качества. Доставка по Москве</description>
+        <sales_notes>Оригинальный пробег 104983 км, аукционный лист</sales_notes>
+        <custom_label_0>АКПП 6HP21</custom_label_0>
+        <custom_label_1>BMW</custom_label_1>
+        <custom_label_2>Б/У</custom_label_2>
+        <custom_label_3>Контрактный</custom_label_3>
+        <param name="Кузов">E60</param>
+        <param name="Двигатель">N52B25AF</param>
+        <param name="Год">2008</param>
+        <param name="Номер по производителю">24007565595</param>
+        <param name="Пробег">104983 км</param>
+      </offer>
+      <offer id="74662116665749136957884816415890884263" available="true" type="vendor.model">
+        <name>АКПП 6HP21 BMW 5 2008 E60 N52B25AF заказать</name>
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0e3266/</url>
+        <price>42999.00</price>
+        <oldprice>47298.90</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>1503223479</categoryId>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0007/66/0007_66_052.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0007/66/0007_66_053.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0007/66/0007_66_054.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0007/66/0007_66_055.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0007/66/0007_66_056.jpg</picture>
+        <typePrefix>АКПП</typePrefix>
+        <vendor>BMW</vendor>
+        <model>6HP21 5 2008 E60 N52B25AF 24007565595</model>
+        <description>Контрактная АКПП 6HP21 для BMW 5 E60 2008. Пробег 104983 км, аукционный лист. Номер 24007565595. Подходит на двигатель N52B25AF. В наличии, возможен самовывоз из Видного.</description>
+        <sales_notes>Оригинальный пробег 104983 км, аукционный лист</sales_notes>
+        <custom_label_0>АКПП 6HP21</custom_label_0>
+        <custom_label_1>BMW</custom_label_1>
+        <custom_label_2>Б/У</custom_label_2>
+        <custom_label_3>Контрактный</custom_label_3>
+        <param name="Кузов">E60</param>
+        <param name="Двигатель">N52B25AF</param>
+        <param name="Год">2008</param>
+        <param name="Номер по производителю">24007565595</param>
+        <param name="Пробег">104983 км</param>
+      </offer>
+      <offer id="256009495980360800578059809137667122483" available="true" type="vendor.model">
+        <name>АКПП 6HP21 BMW 5 2008 E60 N52B25AF купить</name>
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0e3266/</url>
+        <price>42999.00</price>
+        <oldprice>47298.90</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>1503223479</categoryId>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0007/66/0007_66_052.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0007/66/0007_66_053.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0007/66/0007_66_054.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0007/66/0007_66_055.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0007/66/0007_66_056.jpg</picture>
+        <typePrefix>АКПП</typePrefix>
+        <vendor>BMW</vendor>
+        <model>6HP21 5 2008 E60 N52B25AF 24007565595</model>
+        <description>АКПП 6HP21 контрактная для BMW 5 серии E60 2008 года. Оригинальный пробег 104983 км, аукционный лист. Двигатель N52B25AF. Номер 24007565595. Гарантия, доставка.</description>
+        <sales_notes>Оригинальный пробег 104983 км, аукционный лист</sales_notes>
+        <custom_label_0>АКПП 6HP21</custom_label_0>
+        <custom_label_1>BMW</custom_label_1>
+        <custom_label_2>Б/У</custom_label_2>
+        <custom_label_3>Контрактный</custom_label_3>
+        <param name="Кузов">E60</param>
+        <param name="Двигатель">N52B25AF</param>
+        <param name="Год">2008</param>
+        <param name="Номер по производителю">24007565595</param>
+        <param name="Пробег">104983 км</param>
+      </offer>
+    </offers>
+    <collections>
+      <collection id="1503223479">
+        <url>https://cartune-euro.ru/bmw/vse-modeli/akpp-6hp21/</url>
+        <name>АКПП 6HP21 для BMW</name>
+        <description>Автоматическая коробка передач 6HP21 для всех моделей BMW</description>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/42/0008_42_632.jpg</picture>
+      </collection>
+      <collection id="col_220845418948383541571344674807286629544">
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0e1415/</url>
+        <name>АКПП 6HP21 BMW 1 2010 E88 N43B20AA 24007630998 c</name>
+        <description>Контрактная автоматическая коробка передач 6HP21 для BMW 1 серии (E88) 2010 года</description>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/42/0008_42_632.jpg</picture>
+      </collection>
+      <collection id="col_113923495394084075269217529454853913907">
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0e1415/</url>
+        <name>АКПП 6HP21 BMW 1 2010 E88 N43B20AA 24007630998</name>
+        <description>Оригинальная АКПП 6HP21 от BMW, снятая с автомобиля 2010 года.</description>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/42/0008_42_632.jpg</picture>
+      </collection>
+      <collection id="col_196943817713417081757107275357846738454">
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0e1415/</url>
+        <name>АКПП 6HP21 BMW 1 2010 E88 N43B20AA 24007630998 заказать</name>
+        <description>Контрактная АКПП 6HP21 в отличном состоянии. Установлена на BMW 1 (E88) 2010 г.в.</description>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/42/0008_42_632.jpg</picture>
+      </collection>
+      <collection id="col_270916764125390361442334385735926295527">
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0e1415/</url>
+        <name>АКПП 6HP21 BMW 1 2010 E88 N43B20AA 24007630998 купить</name>
+        <description>Автоматическая коробка передач 6HP21 для BMW 1 серии (E88) 2010 года.</description>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/42/0008_42_632.jpg</picture>
+      </collection>
+      <collection id="col_279082986279949821566827308976981524115">
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0e211c/</url>
+        <name>АКПП 6HP21 BMW 1 2011 E88 N43B20AA 24007630998 c</name>
+        <description>Контрактная автоматическая коробка передач 6HP21 для BMW 1 серии (E88) 2011 года</description>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/09/0008_09_012.jpg</picture>
+      </collection>
+      <collection id="col_296749392326675398931804822977448936897">
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0e211c/</url>
+        <name>АКПП 6HP21 BMW 1 2011 E88 N43B20AA 24007630998</name>
+        <description>Оригинальная контрактная АКПП 6HP21 от BMW 1 (E88) 2011 г.в.</description>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/09/0008_09_012.jpg</picture>
+      </collection>
+      <collection id="col_47319199971270435221176073082898148818">
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0e211c/</url>
+        <name>АКПП 6HP21 BMW 1 2011 E88 N43B20AA 24007630998 заказать</name>
+        <description>Контрактная АКПП 6HP21 для BMW 1 (E88) 2011, двигатель N43B20AA, номер</description>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/09/0008_09_012.jpg</picture>
+      </collection>
+      <collection id="col_314757725693458228352504405073329522334">
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0e211c/</url>
+        <name>АКПП 6HP21 BMW 1 2011 E88 N43B20AA 24007630998 купить</name>
+        <description>Автоматическая коробка передач 6HP21 контрактная для BMW 1 (E88) 2011 года.</description>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/09/0008_09_012.jpg</picture>
+      </collection>
+      <collection id="col_244656916660339758021996903411549547483">
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0df3b3/</url>
+        <name>АКПП 6HP21 BMW 3 2010 E90 N43B20AA c доставкой</name>
+        <description>Контрактная АКПП 6HP21 для BMW 3 (E90) 2010 года с двигателем N43B20AA.</description>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0009/28/0009_28_637.jpg</picture>
+      </collection>
+      <collection id="col_132670089355671118489933967509392801351">
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0df3b3/</url>
+        <name>АКПП 6HP21 BMW 3 2010 E90 N43B20AA с гарантией</name>
+        <description>Оригинальная контрактная АКПП 6HP21 для BMW 3 (E90) 2010. Двигатель N43B20AA.</description>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0009/28/0009_28_637.jpg</picture>
+      </collection>
+      <collection id="col_280811573177267483510888763992251324282">
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0df3b3/</url>
+        <name>АКПП 6HP21 BMW 3 2010 E90 N43B20AA заказать</name>
+        <description>Контрактная АКПП 6HP21 для BMW 3 (E90) 2010, N43B20AA. Пробег 99 969 км.</description>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0009/28/0009_28_637.jpg</picture>
+      </collection>
+      <collection id="col_186960897790178568712933779339438263437">
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0df3b3/</url>
+        <name>АКПП 6HP21 BMW 3 2010 E90 N43B20AA купить</name>
+        <description>АКПП 6HP21 контрактная для BMW 3 (E90) 2010, двигатель N43B20AA.</description>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0009/28/0009_28_637.jpg</picture>
+      </collection>
+      <collection id="col_332279324419156601059742121810745752998">
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0dc6a0/</url>
+        <name>АКПП 6HP21 BMW 3 2010 E91 N43B20AA c доставкой</name>
+        <description>Контрактная автоматическая коробка передач 6HP21 для BMW 3 серии E91 2010 года</description>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/44/0010_44_666.jpg</picture>
+      </collection>
+      <collection id="col_326626726293176577575784060015709476820">
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0dc6a0/</url>
+        <name>АКПП 6HP21 BMW 3 2010 E91 N43B20AA с гарантией</name>
+        <description>Оригинальная АКПП 6HP21, снятая с BMW 3 серии E91 2010 года. Двигатель N43B20AA.</description>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/44/0010_44_666.jpg</picture>
+      </collection>
+      <collection id="col_162418829621349547858139894408769165705">
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0dc6a0/</url>
+        <name>АКПП 6HP21 BMW 3 2010 E91 N43B20AA заказать</name>
+        <description>Контрактная коробка передач 6HP21 для BMW 3 серии E91 2010. Двигатель N43B20AA.</description>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/44/0010_44_666.jpg</picture>
+      </collection>
+      <collection id="col_280944656384851126695733846213713274726">
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0dc6a0/</url>
+        <name>АКПП 6HP21 BMW 3 2010 E91 N43B20AA купить</name>
+        <description>Автоматическая коробка передач 6HP21 от BMW 3 серии E91 2010 года.</description>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/44/0010_44_666.jpg</picture>
+      </collection>
+      <collection id="col_22824452039613029760323871922185836856">
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0ec436/</url>
+        <name>АКПП 6HP21 BMW 1 2010 E82 N43B20AA c доставкой</name>
+        <description>Контрактная АКПП 6HP21 для BMW 1 (E82) 2010 года с двигателем N43B20AA.</description>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0003/98/0003_98_460.jpg</picture>
+      </collection>
+      <collection id="col_241369606130533224195923197888382463342">
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0ec436/</url>
+        <name>АКПП 6HP21 BMW 1 2010 E82 N43B20AA с гарантией</name>
+        <description>Оригинальная контрактная АКПП 6HP21 от BMW 1 (E82) 2010 года.</description>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0003/98/0003_98_460.jpg</picture>
+      </collection>
+      <collection id="col_277294336016855679163390010736604606754">
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0ec436/</url>
+        <name>АКПП 6HP21 BMW 1 2010 E82 N43B20AA заказать</name>
+        <description>Контрактная АКПП 6HP21 для BMW 1 (E82) 2010 года.</description>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0003/98/0003_98_460.jpg</picture>
+      </collection>
+      <collection id="col_133334336542106198750298160465049841399">
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0ec436/</url>
+        <name>АКПП 6HP21 BMW 1 2010 E82 N43B20AA купить</name>
+        <description>АКПП 6HP21 контрактная для BMW 1 (E82) 2010 года.</description>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0003/98/0003_98_460.jpg</picture>
+      </collection>
+      <collection id="col_340146042722436019846997158598579923064">
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0e2109/</url>
+        <name>АКПП 6HP21 BMW 3 2007 E91 N54B30A 24007572071 c</name>
+        <description>Контрактная автоматическая коробка передач 6HP21 для BMW 3 серии E91 2007 года</description>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/08/0008_08_824.jpg</picture>
+      </collection>
+      <collection id="col_212812033474994232929730293446838538402">
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0e2109/</url>
+        <name>АКПП 6HP21 BMW 3 2007 E91 N54B30A 24007572071</name>
+        <description>Оригинальная контрактная АКПП 6HP21 от BMW 3 E91.</description>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/08/0008_08_824.jpg</picture>
+      </collection>
+      <collection id="col_65554180223281804023653084691842701356">
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0e2109/</url>
+        <name>АКПП 6HP21 BMW 3 2007 E91 N54B30A 24007572071 заказать</name>
+        <description>Контрактная коробка передач 6HP21 для BMW 3 E91 2007 года. Двигатель N54B30A.</description>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/08/0008_08_824.jpg</picture>
+      </collection>
+      <collection id="col_28682275834318376083683235724996185608">
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0e2109/</url>
+        <name>АКПП 6HP21 BMW 3 2007 E91 N54B30A 24007572071 купить</name>
+        <description>Автоматическая коробка передач 6HP21, снятая с BMW 3 E91 2007 года.</description>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/08/0008_08_824.jpg</picture>
+      </collection>
+      <collection id="col_237045480835405724942879324405959341827">
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0df351/</url>
+        <name>АКПП 6HP21 BMW 1 2008 E82 N54B30A c доставкой</name>
+        <description>Контрактная АКПП 6HP21 для BMW 1 (E82) 2008 года с двигателем N54B30A.</description>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0009/27/0009_27_577.jpg</picture>
+      </collection>
+      <collection id="col_333069343990134359239896670456057643405">
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0df351/</url>
+        <name>АКПП 6HP21 BMW 1 2008 E82 N54B30A с гарантией</name>
+        <description>Оригинальная контрактная АКПП 6HP21 для BMW 1 (E82) 2008.</description>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0009/27/0009_27_577.jpg</picture>
+      </collection>
+      <collection id="col_134889792796226987665508958442966555736">
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0df351/</url>
+        <name>АКПП 6HP21 BMW 1 2008 E82 N54B30A заказать</name>
+        <description>Контрактная АКПП 6HP21 для BMW 1 (E82) 2008, двигатель N54B30A.</description>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0009/27/0009_27_577.jpg</picture>
+      </collection>
+      <collection id="col_11856254620926637258289163871175718244">
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0df351/</url>
+        <name>АКПП 6HP21 BMW 1 2008 E82 N54B30A купить</name>
+        <description>АКПП 6HP21 контрактная для BMW 1 (E82) 2008.</description>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0009/27/0009_27_577.jpg</picture>
+      </collection>
+      <collection id="col_48490482490602942945297753014810818684">
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0e21ee/</url>
+        <name>АКПП 6HP21 BMW 1 2008 E82 N54B30A 24007572071 c</name>
+        <description>Контрактная АКПП 6HP21 для BMW 1 (E82) 2008, двигатель N54B30A, арт. 24007572071.</description>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/10/0008_10_932.jpg</picture>
+      </collection>
+      <collection id="col_63831409236323587220056455318125039339">
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0e21ee/</url>
+        <name>АКПП 6HP21 BMW 1 2008 E82 N54B30A 24007572071</name>
+        <description>Оригинальная АКПП 6HP21 с пробегом 158941 км для BMW 1 (E82) 2008.</description>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/10/0008_10_932.jpg</picture>
+      </collection>
+      <collection id="col_136231920270888948586136749195202414467">
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0e21ee/</url>
+        <name>АКПП 6HP21 BMW 1 2008 E82 N54B30A 24007572071 заказать</name>
+        <description>Контрактная АКПП 6HP21 для BMW 1 (E82) 2008, двигатель N54B30A.</description>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/10/0008_10_932.jpg</picture>
+      </collection>
+      <collection id="col_237619094227639860858990638733211712264">
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0e21ee/</url>
+        <name>АКПП 6HP21 BMW 1 2008 E82 N54B30A 24007572071 купить</name>
+        <description>АКПП 6HP21 для BMW 1 (E82) 2008, N54B30A, арт. 24007572071.</description>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/10/0008_10_932.jpg</picture>
+      </collection>
+      <collection id="col_75446773534864447077692783909946658424">
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0e35f8/</url>
+        <name>АКПП 6HP21 BMW 3 2008 E93 N54B30A c доставкой</name>
+        <description>Контрактная автоматическая коробка передач 6HP21 для BMW 3 серии E93 2008 года</description>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0007/60/0007_60_499.jpg</picture>
+      </collection>
+      <collection id="col_23038795822400505951981463213026744960">
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0e35f8/</url>
+        <name>АКПП 6HP21 BMW 3 2008 E93 N54B30A с гарантией</name>
+        <description>Б/у АКПП 6HP21 от BMW 3 серии E93 2008, двигатель N54B30A.</description>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0007/60/0007_60_499.jpg</picture>
+      </collection>
+      <collection id="col_255547708370864303605406818520347602778">
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0e35f8/</url>
+        <name>АКПП 6HP21 BMW 3 2008 E93 N54B30A заказать</name>
+        <description>Контрактная коробка передач 6HP21 для BMW 3 (E93) 2008, N54B30A.</description>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0007/60/0007_60_499.jpg</picture>
+      </collection>
+      <collection id="col_253890973566705639010786949713950568235">
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0e35f8/</url>
+        <name>АКПП 6HP21 BMW 3 2008 E93 N54B30A купить</name>
+        <description>Автоматическая трансмиссия 6HP21 для BMW 3 серии E93 2008 года, двигатель</description>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0007/60/0007_60_499.jpg</picture>
+      </collection>
+      <collection id="col_145847811668371429716366008611930098113">
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0df383/</url>
+        <name>АКПП 6HP21 BMW Z4 2009 E89 N52B25AF 24007630973 c</name>
+        <description>Контрактная АКПП 6HP21 для BMW Z4 E89 2009. Оригинальный пробег 106895 км.</description>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0009/28/0009_28_063.jpg</picture>
+      </collection>
+      <collection id="col_133323753730661354393010335467785495697">
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0df383/</url>
+        <name>АКПП 6HP21 BMW Z4 2009 E89 N52B25AF 24007630973</name>
+        <description>АКПП 6HP21 с пробегом 106895 км. Подходит на BMW Z4 E89 2009. В наличии в Москве.</description>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0009/28/0009_28_063.jpg</picture>
+      </collection>
+      <collection id="col_325550267420638720448645910368305317841">
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0df383/</url>
+        <name>АКПП 6HP21 BMW Z4 2009 E89 N52B25AF 24007630973 заказать</name>
+        <description>Контрактная коробка передач 6HP21 для BMW Z4. Оригинальный номер 24007630973.</description>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0009/28/0009_28_063.jpg</picture>
+      </collection>
+      <collection id="col_303283599567852792139066603281167534616">
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0df383/</url>
+        <name>АКПП 6HP21 BMW Z4 2009 E89 N52B25AF 24007630973 купить</name>
+        <description>АКПП 6HP21 от BMW Z4 2009. Пробег 106895 км. Гарантия качества. Звоните!</description>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0009/28/0009_28_063.jpg</picture>
+      </collection>
+      <collection id="col_10799009263081070565777333616225461651">
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0e1404/</url>
+        <name>АКПП 6HP21 BMW 3 2008 E93 N54B30A c доставкой</name>
+        <description>Контрактная АКПП 6HP21 для BMW 3 серии E93 2008 года с двигателем N54B30A.</description>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/42/0008_42_450.jpg</picture>
+      </collection>
+      <collection id="col_288877866747209793655088565932443297815">
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0e1404/</url>
+        <name>АКПП 6HP21 BMW 3 E93 N54B30A с гарантией</name>
+        <description>Б/у АКПП 6HP21 от BMW 3 E93 с мотором N54B30A.</description>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/42/0008_42_450.jpg</picture>
+      </collection>
+      <collection id="col_180570021131175732986231114448692187393">
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0e1404/</url>
+        <name>АКПП 6HP21 24007572071 BMW 3 заказать</name>
+        <description>Оригинальная АКПП 6HP21 с номером 24007572071 для BMW 3 серии E93.</description>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/42/0008_42_450.jpg</picture>
+      </collection>
+      <collection id="col_198082699118123597414401905697766621908">
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0e1404/</url>
+        <name>АКПП 6HP21 контрактная BMW 3 купить</name>
+        <description>Контрактная АКПП 6HP21 для BMW 3 (E93) 2008 г.в. Двигатель N54B30A.</description>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/42/0008_42_450.jpg</picture>
+      </collection>
+      <collection id="col_308690763164365249956370753978435210009">
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0e642b/</url>
+        <name>АКПП 6HP21 BMW 3 2007 E92 N54B30A 24007572071 c</name>
+        <description>Контрактная автоматическая коробка передач 6HP21 для BMW 3 серии E92 2007 года</description>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0006/34/0006_34_419.jpg</picture>
+      </collection>
+      <collection id="col_37574485128614915238851948926818605274">
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0e642b/</url>
+        <name>АКПП 6HP21 BMW 3 2007 E92 N54B30A 24007572071</name>
+        <description>Оригинальная контрактная АКПП 6HP21 от BMW 3 E92 2007.</description>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0006/34/0006_34_419.jpg</picture>
+      </collection>
+      <collection id="col_215495337483888219475077218322265405884">
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0e642b/</url>
+        <name>АКПП 6HP21 BMW 3 2007 E92 N54B30A 24007572071 заказать</name>
+        <description>Контрактная АКПП 6HP21 для BMW 3 серии E92 2007.</description>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0006/34/0006_34_419.jpg</picture>
+      </collection>
+      <collection id="col_268942771269980122363702298177237115196">
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0e642b/</url>
+        <name>АКПП 6HP21 BMW 3 2007 E92 N54B30A 24007572071 купить</name>
+        <description>Автоматическая коробка передач 6HP21 контрактная для BMW 3 E92 2007.</description>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0006/34/0006_34_419.jpg</picture>
+      </collection>
+      <collection id="col_284708719900324091330958327704960011180">
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0da4a8/</url>
+        <name>АКПП 6HP21 BMW 3 2012 E92 N53B30A c доставкой</name>
+        <description>Контрактная автоматическая коробка передач 6HP21 для BMW 3 серии E92 2012 года</description>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0011/34/0011_34_348.jpg</picture>
+      </collection>
+      <collection id="col_225623147704462246646404237303840861723">
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0da4a8/</url>
+        <name>АКПП 6HP21 BMW 3 E92 N53B30A 24007630974 с гарантией</name>
+        <description>Оригинальная контрактная АКПП 6HP21 для BMW 3 E92 2012. Двигатель N53B30A.</description>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0011/34/0011_34_348.jpg</picture>
+      </collection>
+      <collection id="col_220359731792319161823856418509081737145">
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0da4a8/</url>
+        <name>АКПП 6HP21 BMW 3 2012 E92 24007630974 заказать</name>
+        <description>Контрактная АКПП 6HP21 от BMW 3 2012 E92 N53B30A. Пробег 131775 км.</description>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0011/34/0011_34_348.jpg</picture>
+      </collection>
+      <collection id="col_303608585816038897563712023097118416456">
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0da4a8/</url>
+        <name>АКПП 6HP21 BMW 3 E92 2012 N53B30A купить</name>
+        <description>Автоматическая коробка передач 6HP21 контрактная для BMW 3 E92 2012 года.</description>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0011/34/0011_34_348.jpg</picture>
+      </collection>
+      <collection id="col_69756586153586557633838494665076645868">
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0e22a9/</url>
+        <name>АКПП 6HP21 BMW 3 2012 E92 N53B30A c доставкой</name>
+        <description>Контрактная автоматическая коробка передач 6HP21 для BMW 3 серии E92 2012 года</description>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/07/0008_07_855.jpg</picture>
+      </collection>
+      <collection id="col_64989974754180328711223882570371242257">
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0e22a9/</url>
+        <name>АКПП 6HP21 BMW 3 2012 E92 N53B30A с гарантией</name>
+        <description>Оригинальная контрактная АКПП 6HP21 от BMW 3 (E92) 2012 г.в. Двигатель N53B30A.</description>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/07/0008_07_855.jpg</picture>
+      </collection>
+      <collection id="col_169529452650137469802322705295587920979">
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0e22a9/</url>
+        <name>АКПП 6HP21 BMW 3 2012 E92 N53B30A заказать</name>
+        <description>Контрактная АКПП 6HP21 для BMW 3 E92 2012. Двигатель N53B30A. Пробег 83 213 км.</description>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/07/0008_07_855.jpg</picture>
+      </collection>
+      <collection id="col_6279663074882733678103367370023832797">
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0e22a9/</url>
+        <name>АКПП 6HP21 BMW 3 2012 E92 N53B30A купить</name>
+        <description>Б/у АКПП 6HP21 от BMW 3 (E92) 2012 года. Двигатель N53B30A. Пробег 83 213 км.</description>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/07/0008_07_855.jpg</picture>
+      </collection>
+      <collection id="col_69697444219321020542524023305349229519">
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0e20d2/</url>
+        <name>АКПП 6HP21 BMW 6 2008 E63 N52B30AF c доставкой</name>
+        <description>Контрактная автоматическая коробка передач 6HP21 для BMW 6 серии (E63) 2008 года</description>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/13/0008_13_596.jpg</picture>
+      </collection>
+      <collection id="col_18082946474368955590492871103978567916">
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0e20d2/</url>
+        <name>АКПП 6HP21 BMW 6 2008 E63 N52B30AF с гарантией</name>
+        <description>Оригинальная контрактная АКПП 6HP21 от BMW 6 (E63) 2008.</description>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/13/0008_13_596.jpg</picture>
+      </collection>
+      <collection id="col_54232717007057589411688143061451026720">
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0e20d2/</url>
+        <name>АКПП 6HP21 BMW 6 2008 E63 N52B30AF заказать</name>
+        <description>Автоматическая коробка передач 6HP21 для BMW 6 (E63) 2008 года.</description>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/13/0008_13_596.jpg</picture>
+      </collection>
+      <collection id="col_14743584873351410041275835987812107443">
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0e20d2/</url>
+        <name>АКПП 6HP21 BMW 6 2008 E63 N52B30AF купить</name>
+        <description>Контрактная АКПП 6HP21 для BMW 6 серии (E63) 2008.</description>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/13/0008_13_596.jpg</picture>
+      </collection>
+      <collection id="col_79697638317944679528283480445476097928">
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0e3266/</url>
+        <name>АКПП 6HP21 BMW 5 2008 E60 N52B25AF c доставкой</name>
+        <description>Контрактная АКПП 6HP21 для BMW 5 серии E60 2008 года с двигателем N52B25AF.</description>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0007/66/0007_66_052.jpg</picture>
+      </collection>
+      <collection id="col_167087819616427360506853826901698167995">
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0e3266/</url>
+        <name>АКПП 6HP21 BMW 5 2008 E60 N52B25AF с гарантией</name>
+        <description>Оригинальная контрактная АКПП 6HP21 от BMW 5 серии E60 2008 года.</description>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0007/66/0007_66_052.jpg</picture>
+      </collection>
+      <collection id="col_74662116665749136957884816415890884263">
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0e3266/</url>
+        <name>АКПП 6HP21 BMW 5 2008 E60 N52B25AF заказать</name>
+        <description>Контрактная АКПП 6HP21 для BMW 5 E60 2008. Пробег 104983 км, аукционный лист.</description>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0007/66/0007_66_052.jpg</picture>
+      </collection>
+      <collection id="col_256009495980360800578059809137667122483">
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0e3266/</url>
+        <name>АКПП 6HP21 BMW 5 2008 E60 N52B25AF купить</name>
+        <description>АКПП 6HP21 контрактная для BMW 5 серии E60 2008 года.</description>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0007/66/0007_66_052.jpg</picture>
+      </collection>
+    </collections>
+  </shop>
+</yml_catalog>
